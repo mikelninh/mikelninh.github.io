@@ -24,3 +24,9 @@ Pflanzliche Gemeinschaftsgastronomie in Berlin: https://github.com/mikelninh/mik
 
 ## Prüfstand
 15/15 simulierte DOM-Prüfungen der Leitstelle beim vorherigen Release. 15/15 simulierte DOM- und Datenprüfungen des World Lab am 28.11.2026: Datenbestand, EU-Filter, Suche, CSV, Standardvergleich, fehlende Werte, eindeutige IDs, gültige Werte, Missionsboard-Präfix, Einreichungsentwurf und DIP-Vollständigkeit. Kein vollständiger visueller Browser- oder Mobiltest; kein echter KI-Lauf; keine Feldwirkung. Keine fremden Supabase-Projekte verändert.
+
+## Einfacher Einstieg und persönliche Schritte (29.11.2026)
+- `start.html`: allgemeinverständlicher Einstieg in die Forschungsbereiche.
+- `together.html`: sechs Themen, drei Zeitbudgets, 18 redaktionell ausgewählte nächste Schritte; Quellen und Grenzen; Links zu öffentlichen Angeboten und dem Missionsboard.
+- Auswahl und selbst berichtete Schritte bleiben lokal, können exportiert oder gelöscht werden. Keine Nutzerprofile, kein Matching, kein Ranking, keine behauptete Wirkung. Berlin ist der erste lokale Kontext; keine bestätigten Einsatzplätze.
+- 11/11 simulierte Funktionsprüfungen erfolgreich (alle 18 Empfehlungen, Quellen, Selbstbericht, Export, Entfernen, Zurücksetzen, DOM-IDs). Kein vollständiger visueller Browser- oder Nutzertest. Nächste Abnahme: reale Nutzung, freiwilliges Feedback, geprüfte Partner und dokumentierte Projektergebnisse.
