@@ -30,3 +30,9 @@ Pflanzliche Gemeinschaftsgastronomie in Berlin: https://github.com/mikelninh/mik
 - `together.html`: sechs Themen, drei Zeitbudgets, 18 redaktionell ausgewählte nächste Schritte; Quellen und Grenzen; Links zu öffentlichen Angeboten und dem Missionsboard.
 - Auswahl und selbst berichtete Schritte bleiben lokal, können exportiert oder gelöscht werden. Keine Nutzerprofile, kein Matching, kein Ranking, keine behauptete Wirkung. Berlin ist der erste lokale Kontext; keine bestätigten Einsatzplätze.
 - 11/11 simulierte Funktionsprüfungen erfolgreich (alle 18 Empfehlungen, Quellen, Selbstbericht, Export, Entfernen, Zurücksetzen, DOM-IDs). Kein vollständiger visueller Browser- oder Nutzertest. Nächste Abnahme: reale Nutzung, freiwilliges Feedback, geprüfte Partner und dokumentierte Projektergebnisse.
+
+## Life / Alltagshilfe und Lebensschule (01.12.2026)
+- `life.html`: lokal ausgeführter Stichwortnavigator mit neun Themenbereichen, 16 kuratierten Berlin-Anlaufstellen und sechs eigenen Alltagsübungen; verlinkt von der neuen Startseite.
+- Keine KI-Diagnose, keine individuelle Beratung, keine Termin- oder Anspruchsprüfung. Krisenhinweise sind statisch sichtbar und zusätzlich über Stichwörter erreichbar; kein validiertes Triage-System. Suchanfragen werden nicht gespeichert oder übertragen; Übungsfortschritt bleibt im lokalen Browser und ist löschbar.
+- Anbieterinformationen recherchiert am 01.12.2026. Kosten, Voraussetzungen, Termine und Verfügbarkeit beim Anbieter prüfen. Kein vollständiges Verzeichnis.
+- 16/16 simulierte Funktionsprüfungen erfolgreich (Daten, Kategorien, Kostenfilter, Suche, unbekannte und dringende Anfragen, Übungen, lokale Speicherung und Reset, DOM-IDs, Referenzen). Öffentliche Seite, Daten und Startseite per Abruf bestätigt. Kein visueller Browser- oder Nutzertest durchgeführt.
