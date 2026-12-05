@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-04T09:40:30Z",
+  "generated_at": "2026-12-05T00:56:07Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 460,
-      "checked_at": "2026-12-04T09:40:30Z"
+      "checked_at": "2026-12-05T00:56:07Z"
     },
     "gazette": {
       "status": "unavailable",
       "url": "https://www.recht.bund.de/",
       "count": 0,
-      "checked_at": "2026-12-04T09:40:30Z"
+      "checked_at": "2026-12-05T00:56:07Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-04T09:40:30Z"
+      "checked_at": "2026-12-05T00:56:07Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-04T09:40:30Z"
+      "checked_at": "2026-12-05T00:56:07Z"
     }
   },
   "cases": [
@@ -127,90 +127,13 @@
       }
     },
     {
-      "id": "338371",
-      "title": "Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
-      "type": "official_legislative_procedure",
-      "gesta": "E045",
-      "status_raw": "Überwiesen",
-      "stage": "deliberation",
-      "source_updated_at": "2026-12-04T07:31:03+01:00",
-      "source_date": "2026-09-30",
-      "source_url": "https://dip.bundestag.de/vorgang/338371",
-      "positions": [
-        {
-          "date": "2026-08-14",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "698431"
-        },
-        {
-          "date": "2026-09-07",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "699105"
-        },
-        {
-          "date": "2026-09-14",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "699473"
-        },
-        {
-          "date": "2026-09-24",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "700375"
-        },
-        {
-          "date": "2026-09-25",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "700446"
-        },
-        {
-          "date": "2026-09-25",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "700565"
-        },
-        {
-          "date": "2026-09-30",
-          "house": "Bundestag",
-          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
-          "source": "https://dip.bundestag.de/vorgang/338371",
-          "position_id": "700888"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
       "id": "334923",
       "title": "Gesetz zur Änderung des Gebäudeenergiegesetzes, zur Änderung des Gebäude-Elektromobilitätsinfrastruktur-Gesetzes und zur Änderung weiterer Vorschriften im Wärmebereich",
       "type": "official_legislative_procedure",
       "gesta": "E035",
       "status_raw": "Verkündet",
       "stage": "promulgated",
-      "source_updated_at": "2026-12-03T15:24:29+01:00",
+      "source_updated_at": "2026-12-04T16:55:37+01:00",
       "source_date": "2026-07-10",
       "source_url": "https://dip.bundestag.de/vorgang/334923",
       "positions": [
@@ -367,6 +290,83 @@
         "url": null,
         "citation": null,
         "source": "DIP structured record"
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "338371",
+      "title": "Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
+      "type": "official_legislative_procedure",
+      "gesta": "E045",
+      "status_raw": "Überwiesen",
+      "stage": "deliberation",
+      "source_updated_at": "2026-12-04T07:31:03+01:00",
+      "source_date": "2026-09-30",
+      "source_url": "https://dip.bundestag.de/vorgang/338371",
+      "positions": [
+        {
+          "date": "2026-08-14",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "698431"
+        },
+        {
+          "date": "2026-09-07",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "699105"
+        },
+        {
+          "date": "2026-09-14",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "699473"
+        },
+        {
+          "date": "2026-09-24",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "700375"
+        },
+        {
+          "date": "2026-09-25",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "700446"
+        },
+        {
+          "date": "2026-09-25",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "700565"
+        },
+        {
+          "date": "2026-09-30",
+          "house": "Bundestag",
+          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
+          "source": "https://dip.bundestag.de/vorgang/338371",
+          "position_id": "700888"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
       },
       "entry_into_force": {
         "verified": false,
