@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-16T02:17:11Z",
+  "generated_at": "2026-12-16T17:10:45Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
-      "count": 464,
-      "checked_at": "2026-12-16T02:17:11Z"
+      "count": 466,
+      "checked_at": "2026-12-16T17:10:45Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-16T02:17:11Z"
+      "checked_at": "2026-12-16T17:10:45Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-16T02:17:11Z"
+      "checked_at": "2026-12-16T17:10:45Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-16T02:17:11Z"
+      "checked_at": "2026-12-16T17:10:45Z"
     }
   },
   "cases": [
@@ -115,6 +115,188 @@
           "event": "Empfehlungen der Ausschüsse",
           "source": "https://dip.bundestag.de/vorgang/334563",
           "position_id": "705328"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "340166",
+      "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze",
+      "type": "official_legislative_procedure",
+      "gesta": "D058",
+      "status_raw": "Verabschiedet",
+      "stage": "parliamentary_decision",
+      "source_updated_at": "2026-12-16T15:51:34+01:00",
+      "source_date": "2026-12-15",
+      "source_url": "https://dip.bundestag.de/vorgang/340166",
+      "positions": [
+        {
+          "date": "2026-10-09",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "701430"
+        },
+        {
+          "date": "2026-10-13",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "701736"
+        },
+        {
+          "date": "2026-11-02",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "702892"
+        },
+        {
+          "date": "2026-11-06",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "703411"
+        },
+        {
+          "date": "2026-11-09",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "703390"
+        },
+        {
+          "date": "2026-11-20",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "704431"
+        },
+        {
+          "date": "2026-11-20",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "704485"
+        },
+        {
+          "date": "2026-12-02",
+          "house": "Bundestag",
+          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705216"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705588"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705910"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705946"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundestag",
+          "event": "3. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705947"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "705984"
+        },
+        {
+          "date": "2026-12-15",
+          "house": "Bundesrat",
+          "event": "Plenarantrag",
+          "source": "https://dip.bundestag.de/vorgang/340166",
+          "position_id": "706288"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "339536",
+      "title": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+      "type": "official_legislative_procedure",
+      "gesta": "E050",
+      "status_raw": "Abgelehnt",
+      "stage": "status_unspecified",
+      "source_updated_at": "2026-12-16T11:19:07+01:00",
+      "source_date": "2026-12-10",
+      "source_url": "https://dip.bundestag.de/vorgang/339536",
+      "positions": [
+        {
+          "date": "2026-09-22",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "700047"
+        },
+        {
+          "date": "2026-09-24",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "700371"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "705598"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "705849"
         }
       ],
       "promulgation": {
@@ -400,62 +582,6 @@
       }
     },
     {
-      "id": "339536",
-      "title": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
-      "type": "official_legislative_procedure",
-      "gesta": "E050",
-      "status_raw": "Abgelehnt",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-15T11:14:46+01:00",
-      "source_date": "2026-12-10",
-      "source_url": "https://dip.bundestag.de/vorgang/339536",
-      "positions": [
-        {
-          "date": "2026-09-22",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "700047"
-        },
-        {
-          "date": "2026-09-24",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "700371"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "705598"
-        },
-        {
-          "date": "2026-12-10",
-          "house": "Bundestag",
-          "event": "2. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "705849"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
       "id": "335813",
       "title": "Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)",
       "type": "official_legislative_procedure",
@@ -486,125 +612,6 @@
           "event": "Beschlussempfehlung und Bericht",
           "source": "https://dip.bundestag.de/vorgang/335813",
           "position_id": "705997"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "340166",
-      "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen und zur Bekämpfung von Steuerhinterziehung sowie zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze",
-      "type": "official_legislative_procedure",
-      "gesta": "D058",
-      "status_raw": "Verabschiedet",
-      "stage": "parliamentary_decision",
-      "source_updated_at": "2026-12-14T12:41:05+01:00",
-      "source_date": "2026-12-11",
-      "source_url": "https://dip.bundestag.de/vorgang/340166",
-      "positions": [
-        {
-          "date": "2026-10-09",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "701430"
-        },
-        {
-          "date": "2026-10-13",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "701736"
-        },
-        {
-          "date": "2026-11-02",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "702892"
-        },
-        {
-          "date": "2026-11-06",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "703411"
-        },
-        {
-          "date": "2026-11-09",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "703390"
-        },
-        {
-          "date": "2026-11-20",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "704431"
-        },
-        {
-          "date": "2026-11-20",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "704485"
-        },
-        {
-          "date": "2026-12-02",
-          "house": "Bundestag",
-          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705216"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705588"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705910"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundestag",
-          "event": "2. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705946"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundestag",
-          "event": "3. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705947"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/340166",
-          "position_id": "705984"
         }
       ],
       "promulgation": {
