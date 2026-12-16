@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-15T01:32:46Z",
+  "generated_at": "2026-12-16T02:17:11Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 464,
-      "checked_at": "2026-12-15T01:32:46Z"
+      "checked_at": "2026-12-16T02:17:11Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-15T01:32:46Z"
+      "checked_at": "2026-12-16T02:17:11Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-15T01:32:46Z"
+      "checked_at": "2026-12-16T02:17:11Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-15T01:32:46Z"
+      "checked_at": "2026-12-16T02:17:11Z"
     }
   },
   "cases": [
@@ -134,36 +134,253 @@
       }
     },
     {
-      "id": "335813",
-      "title": "Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)",
+      "id": "336643",
+      "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
       "type": "official_legislative_procedure",
-      "gesta": "C083",
-      "status_raw": "Beschlussempfehlung liegt vor",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-14T13:41:28+01:00",
-      "source_date": "2026-12-09",
-      "source_url": "https://dip.bundestag.de/vorgang/335813",
+      "gesta": "E040",
+      "status_raw": "Verabschiedet",
+      "stage": "parliamentary_decision",
+      "source_updated_at": "2026-12-15T13:18:56+01:00",
+      "source_date": "2026-12-11",
+      "source_url": "https://dip.bundestag.de/vorgang/336643",
       "positions": [
         {
-          "date": "2026-06-09",
-          "house": "Bundestag",
+          "date": "2026-06-25",
+          "house": "Bundesrat",
           "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/335813",
-          "position_id": "694246"
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "695707"
         },
         {
-          "date": "2026-06-11",
+          "date": "2026-07-03",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "696059"
+        },
+        {
+          "date": "2026-07-10",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "696625"
+        },
+        {
+          "date": "2026-07-10",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "696686"
+        },
+        {
+          "date": "2026-09-16",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "699640"
+        },
+        {
+          "date": "2026-09-24",
           "house": "Bundestag",
           "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/335813",
-          "position_id": "694575"
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "700769"
         },
         {
           "date": "2026-12-09",
           "house": "Bundestag",
           "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/335813",
-          "position_id": "705997"
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "705561"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "705703"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "706176"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "3. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "706186"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "705920"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "705974"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/336643",
+          "position_id": "705976"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "333129",
+      "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+      "type": "official_legislative_procedure",
+      "gesta": "E030",
+      "status_raw": "Verabschiedet",
+      "stage": "parliamentary_decision",
+      "source_updated_at": "2026-12-15T13:16:37+01:00",
+      "source_date": "2026-12-11",
+      "source_url": "https://dip.bundestag.de/vorgang/333129",
+      "positions": [
+        {
+          "date": "2026-03-27",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "689606"
+        },
+        {
+          "date": "2026-04-20",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "690876"
+        },
+        {
+          "date": "2026-04-23",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691484"
+        },
+        {
+          "date": "2026-04-27",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691660"
+        },
+        {
+          "date": "2026-04-28",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691770"
+        },
+        {
+          "date": "2026-05-05",
+          "house": "Bundesrat",
+          "event": "Plenarantrag",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692066"
+        },
+        {
+          "date": "2026-05-05",
+          "house": "Bundesrat",
+          "event": "Plenarantrag",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692069"
+        },
+        {
+          "date": "2026-05-08",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692505"
+        },
+        {
+          "date": "2026-05-08",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692565"
+        },
+        {
+          "date": "2026-05-13",
+          "house": "Bundestag",
+          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692858"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705560"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705702"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706168"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "3. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706173"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705916"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705972"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705979"
         }
       ],
       "promulgation": {
@@ -189,7 +406,7 @@
       "gesta": "E050",
       "status_raw": "Abgelehnt",
       "stage": "status_unspecified",
-      "source_updated_at": "2026-12-14T13:12:59+01:00",
+      "source_updated_at": "2026-12-15T11:14:46+01:00",
       "source_date": "2026-12-10",
       "source_url": "https://dip.bundestag.de/vorgang/339536",
       "positions": [
@@ -220,6 +437,55 @@
           "event": "2. Beratung",
           "source": "https://dip.bundestag.de/vorgang/339536",
           "position_id": "705849"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "335813",
+      "title": "Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)",
+      "type": "official_legislative_procedure",
+      "gesta": "C083",
+      "status_raw": "Beschlussempfehlung liegt vor",
+      "stage": "status_unspecified",
+      "source_updated_at": "2026-12-14T13:41:28+01:00",
+      "source_date": "2026-12-09",
+      "source_url": "https://dip.bundestag.de/vorgang/335813",
+      "positions": [
+        {
+          "date": "2026-06-09",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/335813",
+          "position_id": "694246"
+        },
+        {
+          "date": "2026-06-11",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/335813",
+          "position_id": "694575"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/335813",
+          "position_id": "705997"
         }
       ],
       "promulgation": {
@@ -710,244 +976,6 @@
           "event": "Empfehlungen der Ausschüsse",
           "source": "https://dip.bundestag.de/vorgang/338371",
           "position_id": "705980"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "333129",
-      "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
-      "type": "official_legislative_procedure",
-      "gesta": "E030",
-      "status_raw": "Beschlussempfehlung liegt vor",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-14T12:35:26+01:00",
-      "source_date": "2026-12-11",
-      "source_url": "https://dip.bundestag.de/vorgang/333129",
-      "positions": [
-        {
-          "date": "2026-03-27",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "689606"
-        },
-        {
-          "date": "2026-04-20",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "690876"
-        },
-        {
-          "date": "2026-04-23",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "691484"
-        },
-        {
-          "date": "2026-04-27",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "691660"
-        },
-        {
-          "date": "2026-04-28",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "691770"
-        },
-        {
-          "date": "2026-05-05",
-          "house": "Bundesrat",
-          "event": "Plenarantrag",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "692066"
-        },
-        {
-          "date": "2026-05-05",
-          "house": "Bundesrat",
-          "event": "Plenarantrag",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "692069"
-        },
-        {
-          "date": "2026-05-08",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "692505"
-        },
-        {
-          "date": "2026-05-08",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "692565"
-        },
-        {
-          "date": "2026-05-13",
-          "house": "Bundestag",
-          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "692858"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "705560"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "705702"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "705916"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "705972"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/333129",
-          "position_id": "705979"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "336643",
-      "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
-      "type": "official_legislative_procedure",
-      "gesta": "E040",
-      "status_raw": "Beschlussempfehlung liegt vor",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-14T12:31:58+01:00",
-      "source_date": "2026-12-11",
-      "source_url": "https://dip.bundestag.de/vorgang/336643",
-      "positions": [
-        {
-          "date": "2026-06-25",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "695707"
-        },
-        {
-          "date": "2026-07-03",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "696059"
-        },
-        {
-          "date": "2026-07-10",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "696625"
-        },
-        {
-          "date": "2026-07-10",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "696686"
-        },
-        {
-          "date": "2026-09-16",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "699640"
-        },
-        {
-          "date": "2026-09-24",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "700769"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "705561"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "705703"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "705920"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "705974"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/336643",
-          "position_id": "705976"
         }
       ],
       "promulgation": {
@@ -1613,6 +1641,22 @@
     "note": "Public GitHub Issues. Counts do not measure public support or representativeness."
   },
   "changes": [
+    {
+      "id": "333129",
+      "type": "official_status_change",
+      "at": "2026-12-16T02:17:11Z",
+      "old": "Beschlussempfehlung liegt vor",
+      "new": "Verabschiedet",
+      "source_url": "https://dip.bundestag.de/vorgang/333129"
+    },
+    {
+      "id": "336643",
+      "type": "official_status_change",
+      "at": "2026-12-16T02:17:11Z",
+      "old": "Beschlussempfehlung liegt vor",
+      "new": "Verabschiedet",
+      "source_url": "https://dip.bundestag.de/vorgang/336643"
+    },
     {
       "id": "340166",
       "type": "official_status_change",
