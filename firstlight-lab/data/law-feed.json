@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-17T00:02:02Z",
+  "generated_at": "2026-12-17T12:58:21Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 466,
-      "checked_at": "2026-12-17T00:02:02Z"
+      "checked_at": "2026-12-17T12:58:21Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-17T00:02:02Z"
+      "checked_at": "2026-12-17T12:58:21Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-17T00:02:02Z"
+      "checked_at": "2026-12-17T12:58:21Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-17T00:02:02Z"
+      "checked_at": "2026-12-17T12:58:21Z"
     }
   },
   "cases": [
@@ -115,6 +115,160 @@
           "event": "Empfehlungen der Ausschüsse",
           "source": "https://dip.bundestag.de/vorgang/334563",
           "position_id": "705328"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "334473",
+      "title": "Gesetz zur Änderung des Strafrechts - Umsetzung der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt sowie zur Änderung der Zustellungspauschalen und Gebühren im Gesetz über Ordnungswidrigkeiten und in den Justizkostengesetzen",
+      "type": "official_legislative_procedure",
+      "gesta": "C071",
+      "status_raw": "Beschlussempfehlung liegt vor",
+      "stage": "status_unspecified",
+      "source_updated_at": "2026-12-17T13:30:02+01:00",
+      "source_date": "2026-12-16",
+      "source_url": "https://dip.bundestag.de/vorgang/334473",
+      "positions": [
+        {
+          "date": "2026-05-01",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "691947"
+        },
+        {
+          "date": "2026-05-26",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "693506"
+        },
+        {
+          "date": "2026-06-01",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "693941"
+        },
+        {
+          "date": "2026-06-11",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "694903"
+        },
+        {
+          "date": "2026-06-12",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "694684"
+        },
+        {
+          "date": "2026-06-12",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "694742"
+        },
+        {
+          "date": "2026-06-24",
+          "house": "Bundestag",
+          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "695472"
+        },
+        {
+          "date": "2026-09-10",
+          "house": "Bundestag",
+          "event": "Änderung der Ausschussüberweisung",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "699347"
+        },
+        {
+          "date": "2026-12-16",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "706471"
+        },
+        {
+          "date": "2026-12-16",
+          "house": "Bundestag",
+          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
+          "source": "https://dip.bundestag.de/vorgang/334473",
+          "position_id": "706509"
+        }
+      ],
+      "promulgation": {
+        "verified": false,
+        "url": null,
+        "citation": null,
+        "source": null
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "339536",
+      "title": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+      "type": "official_legislative_procedure",
+      "gesta": "E050",
+      "status_raw": "Abgelehnt",
+      "stage": "status_unspecified",
+      "source_updated_at": "2026-12-17T13:11:24+01:00",
+      "source_date": "2026-12-10",
+      "source_url": "https://dip.bundestag.de/vorgang/339536",
+      "positions": [
+        {
+          "date": "2026-09-22",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "700047"
+        },
+        {
+          "date": "2026-09-24",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "700371"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "705598"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/339536",
+          "position_id": "705849"
         }
       ],
       "promulgation": {
@@ -241,62 +395,6 @@
           "event": "Plenarantrag",
           "source": "https://dip.bundestag.de/vorgang/340166",
           "position_id": "706288"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "339536",
-      "title": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
-      "type": "official_legislative_procedure",
-      "gesta": "E050",
-      "status_raw": "Abgelehnt",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-16T11:19:07+01:00",
-      "source_date": "2026-12-10",
-      "source_url": "https://dip.bundestag.de/vorgang/339536",
-      "positions": [
-        {
-          "date": "2026-09-22",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "700047"
-        },
-        {
-          "date": "2026-09-24",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "700371"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "705598"
-        },
-        {
-          "date": "2026-12-10",
-          "house": "Bundestag",
-          "event": "2. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/339536",
-          "position_id": "705849"
         }
       ],
       "promulgation": {
@@ -1242,76 +1340,6 @@
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/372",
         "citation": "BGBl. 2026 I Nr. 372 vom 11.12.2026",
         "source": "BGBl GESTA exact match"
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "340171",
-      "title": "Gesetz zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt",
-      "type": "official_legislative_procedure",
-      "gesta": "C105",
-      "status_raw": "Dem Bundestag zugeleitet - Noch nicht beraten",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-09T17:31:42+01:00",
-      "source_date": "2026-12-09",
-      "source_url": "https://dip.bundestag.de/vorgang/340171",
-      "positions": [
-        {
-          "date": "2026-10-09",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "701435"
-        },
-        {
-          "date": "2026-11-03",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "703015"
-        },
-        {
-          "date": "2026-11-09",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "703507"
-        },
-        {
-          "date": "2026-11-20",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "704435"
-        },
-        {
-          "date": "2026-11-20",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "704490"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/340171",
-          "position_id": "705541"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
       },
       "entry_into_force": {
         "verified": false,
