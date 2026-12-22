@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "TED Search API v3 / api.ted.europa.eu",
-  "fetched_at": "2026-12-21T14:59:20.831336+00:00",
+  "fetched_at": "2026-12-22T00:26:51.462164+00:00",
   "coverage": "German IT/software/AI shortlist, last 60 days; up to 300 per query; active TED scope; not exhaustive",
   "successful_queries": 3,
   "queries": [
@@ -562,27 +562,28 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/888230-2026"
     },
     {
-      "id": "885831-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für die Linux-Systemadministration und Unterstützungsleistungen für Container-Technologien in zwei Losen",
-      "buyer": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
+      "id": "886770-2026",
+      "title": "Germany – Document management software development services – Beschaffung eines Intelligenten Content-Managementsystems (E-Akte BW) für das Land Baden-Württemberg",
+      "buyer": "Ministerium des Inneren, für Digitalisierung und Europa Baden-Württemberg",
       "buyer_country": "DEU",
       "published": "2026-12-21",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-29",
+      "deadline": "2027-01-28",
       "deadlines": [
         {
-          "date": "2027-01-29",
-          "kind": "tender",
+          "date": "2027-01-28",
+          "kind": "participation",
           "lot": ""
         }
       ],
       "cpv": [
-        "72000000"
+        "72212311",
+        "72220000"
       ],
-      "value": "81694200",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/885831-2026"
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/886770-2026"
     },
     {
       "id": "887203-2026",
@@ -637,23 +638,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/885581-2026"
     },
     {
-      "id": "885364-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – \"Software-Dienstleistungen Mein Bildungsraum\", ECA-2026-051",
-      "buyer": "Bundesdruckerei GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72000000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/885364-2026"
-    },
-    {
       "id": "885489-2026",
       "title": "Germany – Internet services – Gemeinde Mamming - Vergabe Breitband",
       "buyer": "Gemeinde Mamming",
@@ -671,82 +655,44 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/885489-2026"
     },
     {
-      "id": "886770-2026",
-      "title": "Germany – Document management software development services – Beschaffung eines Intelligenten Content-Managementsystems (E-Akte BW) für das Land Baden-Württemberg",
-      "buyer": "Ministerium des Inneren, für Digitalisierung und Europa Baden-Württemberg",
+      "id": "885364-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – \"Software-Dienstleistungen Mein Bildungsraum\", ECA-2026-051",
+      "buyer": "Bundesdruckerei GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72000000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/885364-2026"
+    },
+    {
+      "id": "885831-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für die Linux-Systemadministration und Unterstützungsleistungen für Container-Technologien in zwei Losen",
+      "buyer": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
       "buyer_country": "DEU",
       "published": "2026-12-21",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-28",
+      "deadline": "2027-01-29",
       "deadlines": [
         {
-          "date": "2027-01-28",
-          "kind": "participation",
+          "date": "2027-01-29",
+          "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "72212311",
-        "72220000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/886770-2026"
-    },
-    {
-      "id": "888996-2026",
-      "title": "Germany – Software package and information systems – Leitstellentechnik für die Integrierte Leitstelle der Stadt Halle (Saale) und den Saalekreis",
-      "buyer": "Team Vergabe Lieferungen/Dienstleistungen",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "pin-only",
-      "stage": "planning",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000",
-        "30200000",
-        "32573000",
-        "72267000"
-      ],
-      "value": "10796097.39",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/888996-2026"
-    },
-    {
-      "id": "889360-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – SAP-Beratung, Entwicklung- und Anwendungsbetreuung im SAP S4/HANA Rechnungswesen",
-      "buyer": "Deutscher Akademischer Austauschdienst e. V.",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
         "72000000"
       ],
-      "value": "5000000",
+      "value": "81694200",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/889360-2026"
-    },
-    {
-      "id": "888180-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – PostgreSQL DB Service",
-      "buyer": "Techniker Krankenkasse",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72000000"
-      ],
-      "value": "-1",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/888180-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/885831-2026"
     },
     {
       "id": "886474-2026",
@@ -773,9 +719,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/886474-2026"
     },
     {
-      "id": "887987-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – MISC RV ITSG 2026",
-      "buyer": "Mobil ISC GmbH",
+      "id": "888180-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – PostgreSQL DB Service",
+      "buyer": "Techniker Krankenkasse",
       "buyer_country": "DEU",
       "published": "2026-12-21",
       "notice_type": "can-standard",
@@ -785,9 +731,43 @@
       "cpv": [
         "72000000"
       ],
+      "value": "-1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/888180-2026"
+    },
+    {
+      "id": "889360-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – SAP-Beratung, Entwicklung- und Anwendungsbetreuung im SAP S4/HANA Rechnungswesen",
+      "buyer": "Deutscher Akademischer Austauschdienst e. V.",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72000000"
+      ],
+      "value": "5000000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/889360-2026"
+    },
+    {
+      "id": "888794-2026",
+      "title": "Germany – Software maintenance and repair services – Softwarepflege Opentext SMA-X Lizenzen",
+      "buyer": "Berliner Wasserbetriebe",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72267000"
+      ],
       "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/887987-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/888794-2026"
     },
     {
       "id": "886249-2026",
@@ -830,27 +810,29 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/887192-2026"
     },
     {
-      "id": "887261-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Entwicklungsleistungen für den Vollzug des nationalen und Europäischen Emissionshandels (SDK)",
-      "buyer": "Umweltbundesamt",
+      "id": "888996-2026",
+      "title": "Germany – Software package and information systems – Leitstellentechnik für die Integrierte Leitstelle der Stadt Halle (Saale) und den Saalekreis",
+      "buyer": "Team Vergabe Lieferungen/Dienstleistungen",
       "buyer_country": "DEU",
       "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
+      "notice_type": "pin-only",
+      "stage": "planning",
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "72000000",
-        "75130000"
+        "48000000",
+        "30200000",
+        "32573000",
+        "72267000"
       ],
-      "value": "1",
+      "value": "10796097.39",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/887261-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/888996-2026"
     },
     {
-      "id": "888794-2026",
-      "title": "Germany – Software maintenance and repair services – Softwarepflege Opentext SMA-X Lizenzen",
-      "buyer": "Berliner Wasserbetriebe",
+      "id": "887987-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – MISC RV ITSG 2026",
+      "buyer": "Mobil ISC GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-21",
       "notice_type": "can-standard",
@@ -858,11 +840,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "72267000"
+        "72000000"
       ],
       "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/888794-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/887987-2026"
     },
     {
       "id": "889062-2026",
@@ -909,6 +891,24 @@
       "value": "2200000",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/889054-2026"
+    },
+    {
+      "id": "887261-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Entwicklungsleistungen für den Vollzug des nationalen und Europäischen Emissionshandels (SDK)",
+      "buyer": "Umweltbundesamt",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72000000",
+        "75130000"
+      ],
+      "value": "1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/887261-2026"
     },
     {
       "id": "888006-2026",
@@ -1420,6 +1420,82 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/888373-2026"
     },
     {
+      "id": "886248-2026",
+      "title": "Germany – Database software package – Cloudera Base on premises - Standard",
+      "buyer": "Bundesrepublik Deutschland - Finanzagentur GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-21",
+      "deadlines": [
+        {
+          "date": "2027-01-21",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48611000",
+        "48610000",
+        "48000000",
+        "48626000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/886248-2026"
+    },
+    {
+      "id": "889688-2026",
+      "title": "Germany – Construction work – Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam",
+      "buyer": "Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-27",
+      "deadlines": [
+        {
+          "date": "2027-01-27",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "45000000",
+        "48921000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/889688-2026"
+    },
+    {
+      "id": "887095-2026",
+      "title": "Germany – Clustering software package – Rechencluster zur Verarbeitung und Analyse von Sequenzierungsdaten mit hoher Durchsatzrate",
+      "buyer": "Ruhr-Universität Bochum",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-15",
+      "deadlines": [
+        {
+          "date": "2027-01-15",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48626000",
+        "48620000",
+        "32420000",
+        "30000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/887095-2026"
+    },
+    {
       "id": "886777-2026",
       "title": "Germany – Photocopier repair services – Lieferung, Installation, Service und Wartung von Druck- und Multifunktionssystemen Stadt Erftstadt",
       "buyer": "Stadt Erftstadt",
@@ -1464,82 +1540,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/889581-2026"
     },
     {
-      "id": "889688-2026",
-      "title": "Germany – Construction work – Erweiterung Waldstadt-GS (27), Los 14.8 Gebäudeautomation, Potsdam",
-      "buyer": "Kommunaler Immobilien Service Potsdam (KIS) Eigenbetrieb der Landeshauptstadt Potsdam",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-27",
-      "deadlines": [
-        {
-          "date": "2027-01-27",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "45000000",
-        "48921000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/889688-2026"
-    },
-    {
-      "id": "886248-2026",
-      "title": "Germany – Database software package – Cloudera Base on premises - Standard",
-      "buyer": "Bundesrepublik Deutschland - Finanzagentur GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-21",
-      "deadlines": [
-        {
-          "date": "2027-01-21",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48611000",
-        "48610000",
-        "48000000",
-        "48626000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/886248-2026"
-    },
-    {
-      "id": "887095-2026",
-      "title": "Germany – Clustering software package – Rechencluster zur Verarbeitung und Analyse von Sequenzierungsdaten mit hoher Durchsatzrate",
-      "buyer": "Ruhr-Universität Bochum",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-15",
-      "deadlines": [
-        {
-          "date": "2027-01-15",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48626000",
-        "48620000",
-        "32420000",
-        "30000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/887095-2026"
-    },
-    {
       "id": "888871-2026",
       "title": "Germany – Software package and information systems – Softwarelösung BitLocker Schlüsselverwaltung",
       "buyer": "Landeshauptstadt Stuttgart, Haupt- und Personalamt, Abt. Allgemeiner Service, Zentraler Einkauf",
@@ -1555,44 +1555,6 @@
       "value": "404429",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/888871-2026"
-    },
-    {
-      "id": "888308-2026",
-      "title": "Germany – Servers – Standard VM-Ware ESX Server inkl. 5 Jahre Wartung",
-      "buyer": "Technische Universität Ilmenau, Dezernat Finanzen, Zentrale Vergabestelle",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48820000",
-        "50312100"
-      ],
-      "value": "247673.6",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/888308-2026"
-    },
-    {
-      "id": "885094-2026",
-      "title": "Germany – Security cameras – RV Bodycam und DEIG",
-      "buyer": "Polizeiinspektion Zentrale Dienste Sachsen-Anhalt",
-      "buyer_country": "DEU",
-      "published": "2026-12-21",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "35125300",
-        "48210000",
-        "35000000",
-        "35200000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/885094-2026"
     },
     {
       "id": "887556-2026",
@@ -1615,6 +1577,25 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/887556-2026"
     },
     {
+      "id": "886172-2026",
+      "title": "Germany – Switching station installation work – Bau Kreativforum, Cleantech Innovation Park, Hallstadt",
+      "buyer": "Cleantech Innovation Park GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "45315700",
+        "48921000",
+        "31213000"
+      ],
+      "value": "179007.25",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/886172-2026"
+    },
+    {
       "id": "887576-2026",
       "title": "Germany – Business transaction and personal business software package – SAP Business Data Cloud",
       "buyer": "Investitionsbank des Landes Brandenburg",
@@ -1630,6 +1611,24 @@
       "value": "511516.8",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/887576-2026"
+    },
+    {
+      "id": "888308-2026",
+      "title": "Germany – Servers – Standard VM-Ware ESX Server inkl. 5 Jahre Wartung",
+      "buyer": "Technische Universität Ilmenau, Dezernat Finanzen, Zentrale Vergabestelle",
+      "buyer_country": "DEU",
+      "published": "2026-12-21",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48820000",
+        "50312100"
+      ],
+      "value": "247673.6",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/888308-2026"
     },
     {
       "id": "888342-2026",
@@ -1649,9 +1648,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/888342-2026"
     },
     {
-      "id": "886172-2026",
-      "title": "Germany – Switching station installation work – Bau Kreativforum, Cleantech Innovation Park, Hallstadt",
-      "buyer": "Cleantech Innovation Park GmbH",
+      "id": "885094-2026",
+      "title": "Germany – Security cameras – RV Bodycam und DEIG",
+      "buyer": "Polizeiinspektion Zentrale Dienste Sachsen-Anhalt",
       "buyer_country": "DEU",
       "published": "2026-12-21",
       "notice_type": "can-standard",
@@ -1659,13 +1658,14 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "45315700",
-        "48921000",
-        "31213000"
+        "35125300",
+        "48210000",
+        "35000000",
+        "35200000"
       ],
-      "value": "179007.25",
+      "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/886172-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/885094-2026"
     },
     {
       "id": "883506-2026",
@@ -1980,80 +1980,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/883500-2026"
     },
     {
-      "id": "880828-2026",
-      "title": "Germany – Programming services of application software – Anwendungsoptimierung des Projektinformationssystems PRORA",
-      "buyer": "Bundesministerium für Verkehr",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-28",
-      "deadlines": [
-        {
-          "date": "2027-01-28",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "72212000",
-        "48614000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/880828-2026"
-    },
-    {
-      "id": "880785-2026",
-      "title": "Germany – Installation services (except software) – Netzwerk-Kommunikations-Infrastruktur",
-      "buyer": "Techniker Krankenkasse",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "51000000",
-        "32415000",
-        "32420000",
-        "72315000",
-        "72511000",
-        "72710000",
-        "50000000",
-        "45314320"
-      ],
-      "value": "-1",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/880785-2026"
-    },
-    {
-      "id": "880905-2026",
-      "title": "Germany – Document creation, drawing, imaging, scheduling and productivity software package – Ausschreibung eines Adobe ETLA",
-      "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-18",
-      "deadlines": [
-        {
-          "date": "2027-01-18",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48300000",
-        "48310000",
-        "48320000",
-        "72268000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/880905-2026"
-    },
-    {
       "id": "881312-2026",
       "title": "Germany – Business and management consultancy services – Rahmenvereinbarung über die Beauftragung eines externen betrieblichen Datenschutzbeauftragten",
       "buyer": "\"Stiftung Kinder forschen\"",
@@ -2074,30 +2000,96 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/881312-2026"
     },
     {
-      "id": "881421-2026",
-      "title": "Germany – Legal advisory and information services – ein/eine externe(r) Datenschutzbeauftragte(r) (DSB) für die Stiftung für Hochschulzulassung",
-      "buyer": "Stiftung für Hochschulzulassung (SfH)",
+      "id": "882632-2026",
+      "title": "Germany – Internet services – Wirtschaftlichkeitslückenförderung Breitband der Gemeinden Mielkendorf, Molfsee, Rodenbek (II)",
+      "buyer": "Amt Eidertal, handelnd für die Gemeinden Mielkendorf, Molfsee, Rodenbek",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72400000"
+      ],
+      "value": "1181085.11",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882632-2026"
+    },
+    {
+      "id": "881954-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Enterprise ON-Pemises Corporate",
+      "buyer": "Universität der Bundeswehr München",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72000000"
+      ],
+      "value": "168840",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881954-2026"
+    },
+    {
+      "id": "882443-2026",
+      "title": "Germany – Software maintenance and repair services – Verfahrenspflege einer Software",
+      "buyer": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72267000",
+        "72212490"
+      ],
+      "value": "415000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882443-2026"
+    },
+    {
+      "id": "882578-2026",
+      "title": "Germany – Internet services – Hilgertshausen-Tandern - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0",
+      "buyer": "Gemeinde Hilgertshausen-Tandern",
       "buyer_country": "DEU",
       "published": "2026-12-18",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-28",
+      "deadline": "2027-02-04",
       "deadlines": [
         {
-          "date": "2027-01-28",
-          "kind": "tender",
+          "date": "2027-02-04",
+          "kind": "participation",
           "lot": ""
         }
       ],
       "cpv": [
-        "79140000",
-        "79410000",
-        "72220000",
-        "79417000"
+        "72400000"
       ],
-      "value": "216000",
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882578-2026"
+    },
+    {
+      "id": "884639-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvertrag über Testdienstleistungen 2026",
+      "buyer": "Staatsbetrieb Sächsische Informatik Dienste",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "72000000"
+      ],
+      "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881421-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/884639-2026"
     },
     {
       "id": "884584-2026",
@@ -2123,9 +2115,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/884584-2026"
     },
     {
-      "id": "884639-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvertrag über Testdienstleistungen 2026",
-      "buyer": "Staatsbetrieb Sächsische Informatik Dienste",
+      "id": "883552-2026",
+      "title": "Germany – Software programming and consultancy services – Ex-Post: civillent GmbH - Softwarelösung zur automatisierten Rechnungsprüfung in der Eingliederungshilfe (BTHG)",
+      "buyer": "civillent GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-18",
       "notice_type": "can-standard",
@@ -2133,11 +2125,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "72000000"
+        "72200000"
       ],
       "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/884639-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/883552-2026"
     },
     {
       "id": "883568-2026",
@@ -2163,78 +2155,28 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/883568-2026"
     },
     {
-      "id": "881954-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – Enterprise ON-Pemises Corporate",
-      "buyer": "Universität der Bundeswehr München",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72000000"
-      ],
-      "value": "168840",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881954-2026"
-    },
-    {
-      "id": "882150-2026",
-      "title": "Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen",
-      "buyer": "Kliniken der Stadt Köln gGmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72000000"
-      ],
-      "value": "0.01",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882150-2026"
-    },
-    {
-      "id": "882632-2026",
-      "title": "Germany – Internet services – Wirtschaftlichkeitslückenförderung Breitband der Gemeinden Mielkendorf, Molfsee, Rodenbek (II)",
-      "buyer": "Amt Eidertal, handelnd für die Gemeinden Mielkendorf, Molfsee, Rodenbek",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72400000"
-      ],
-      "value": "1181085.11",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882632-2026"
-    },
-    {
-      "id": "882578-2026",
-      "title": "Germany – Internet services – Hilgertshausen-Tandern - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0",
-      "buyer": "Gemeinde Hilgertshausen-Tandern",
+      "id": "883936-2026",
+      "title": "Germany – World wide web (www) site design services – Weiterentwicklung und Betrieb der Website sowie des Cybersicherheitsportals der CSBW",
+      "buyer": "Land Baden-Württemberg vertreten durch die Cybersicherheitsagentur Baden-Württemberg",
       "buyer_country": "DEU",
       "published": "2026-12-18",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-02-04",
+      "deadline": "2027-01-12",
       "deadlines": [
         {
-          "date": "2027-02-04",
-          "kind": "participation",
+          "date": "2027-01-12",
+          "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "72400000"
+        "72413000",
+        "72000000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882578-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/883936-2026"
     },
     {
       "id": "883448-2026",
@@ -2267,6 +2209,106 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/883448-2026"
     },
     {
+      "id": "880905-2026",
+      "title": "Germany – Document creation, drawing, imaging, scheduling and productivity software package – Ausschreibung eines Adobe ETLA",
+      "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-18",
+      "deadlines": [
+        {
+          "date": "2027-01-18",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48300000",
+        "48310000",
+        "48320000",
+        "72268000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/880905-2026"
+    },
+    {
+      "id": "880828-2026",
+      "title": "Germany – Programming services of application software – Anwendungsoptimierung des Projektinformationssystems PRORA",
+      "buyer": "Bundesministerium für Verkehr",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-28",
+      "deadlines": [
+        {
+          "date": "2027-01-28",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "72212000",
+        "48614000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/880828-2026"
+    },
+    {
+      "id": "881421-2026",
+      "title": "Germany – Legal advisory and information services – ein/eine externe(r) Datenschutzbeauftragte(r) (DSB) für die Stiftung für Hochschulzulassung",
+      "buyer": "Stiftung für Hochschulzulassung (SfH)",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-28",
+      "deadlines": [
+        {
+          "date": "2027-01-28",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "79140000",
+        "79410000",
+        "72220000",
+        "79417000"
+      ],
+      "value": "216000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881421-2026"
+    },
+    {
+      "id": "880785-2026",
+      "title": "Germany – Installation services (except software) – Netzwerk-Kommunikations-Infrastruktur",
+      "buyer": "Techniker Krankenkasse",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "51000000",
+        "32415000",
+        "32420000",
+        "72315000",
+        "72511000",
+        "72710000",
+        "50000000",
+        "45314320"
+      ],
+      "value": "-1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/880785-2026"
+    },
+    {
       "id": "880340-2026",
       "title": "Germany – IT services: consulting, software development, Internet and support – Anwendung Gesundheitsscoring",
       "buyer": "BARMER Beschaffung und Vergabe",
@@ -2282,41 +2324,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/880340-2026"
-    },
-    {
-      "id": "882443-2026",
-      "title": "Germany – Software maintenance and repair services – Verfahrenspflege einer Software",
-      "buyer": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72267000",
-        "72212490"
-      ],
-      "value": "415000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882443-2026"
-    },
-    {
-      "id": "883552-2026",
-      "title": "Germany – Software programming and consultancy services – Ex-Post: civillent GmbH - Softwarelösung zur automatisierten Rechnungsprüfung in der Eingliederungshilfe (BTHG)",
-      "buyer": "civillent GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "72200000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/883552-2026"
     },
     {
       "id": "881285-2026",
@@ -2355,28 +2362,21 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/881203-2026"
     },
     {
-      "id": "883936-2026",
-      "title": "Germany – World wide web (www) site design services – Weiterentwicklung und Betrieb der Website sowie des Cybersicherheitsportals der CSBW",
-      "buyer": "Land Baden-Württemberg vertreten durch die Cybersicherheitsagentur Baden-Württemberg",
+      "id": "882150-2026",
+      "title": "Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen",
+      "buyer": "Kliniken der Stadt Köln gGmbH",
       "buyer_country": "DEU",
       "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-12",
-      "deadlines": [
-        {
-          "date": "2027-01-12",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
       "cpv": [
-        "72413000",
         "72000000"
       ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/883936-2026"
+      "value": "0.01",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882150-2026"
     },
     {
       "id": "883156-2026",
@@ -2725,27 +2725,21 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/881673-2026"
     },
     {
-      "id": "884434-2026",
-      "title": "Germany – Software package and information systems – Rahmenvertrag - Lieferung von Splunk Lizenzen im Auftrag der neu-itec GmbH",
-      "buyer": "neu-itec GmbH",
+      "id": "884422-2026",
+      "title": "Germany – Software package and information systems – TerraSAR-X Daten",
+      "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
       "buyer_country": "DEU",
       "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-28",
-      "deadlines": [
-        {
-          "date": "2027-01-28",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
       "cpv": [
         "48000000"
       ],
-      "value": "619200",
+      "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/884434-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/884422-2026"
     },
     {
       "id": "884578-2026",
@@ -2769,81 +2763,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/884578-2026"
-    },
-    {
-      "id": "884294-2026",
-      "title": "Germany – Software package and information systems – Rahmenvereinbarung über den Bezug von Microsoft-Lizenzen einschließlich Beratungs- und Unterstützungsleistungen",
-      "buyer": "Landratsamt Main-Tauber-Kreis",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "4400000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/884294-2026"
-    },
-    {
-      "id": "882287-2026",
-      "title": "Germany – Software package and information systems – SV-DBÖ-261214-001, Beschaffung einer integrierten Niederspannungs-Plattform (iNSP) einschließlich Nutzungsrechte, Wartung, Support und Einführung",
-      "buyer": "SWM Infrastruktur GmbH & Co. KG",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-26",
-      "deadlines": [
-        {
-          "date": "2027-01-26",
-          "kind": "participation",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882287-2026"
-    },
-    {
-      "id": "884422-2026",
-      "title": "Germany – Software package and information systems – TerraSAR-X Daten",
-      "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/884422-2026"
-    },
-    {
-      "id": "880563-2026",
-      "title": "Germany – Software package and information systems – AutoDesk Lizenzen",
-      "buyer": "Hamburger Energienetze GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000",
-        "48300000"
-      ],
-      "value": "950689",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/880563-2026"
     },
     {
       "id": "881348-2026",
@@ -2884,6 +2803,205 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/882083-2026"
+    },
+    {
+      "id": "882287-2026",
+      "title": "Germany – Software package and information systems – SV-DBÖ-261214-001, Beschaffung einer integrierten Niederspannungs-Plattform (iNSP) einschließlich Nutzungsrechte, Wartung, Support und Einführung",
+      "buyer": "SWM Infrastruktur GmbH & Co. KG",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-26",
+      "deadlines": [
+        {
+          "date": "2027-01-26",
+          "kind": "participation",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882287-2026"
+    },
+    {
+      "id": "884294-2026",
+      "title": "Germany – Software package and information systems – Rahmenvereinbarung über den Bezug von Microsoft-Lizenzen einschließlich Beratungs- und Unterstützungsleistungen",
+      "buyer": "Landratsamt Main-Tauber-Kreis",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "4400000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/884294-2026"
+    },
+    {
+      "id": "884434-2026",
+      "title": "Germany – Software package and information systems – Rahmenvertrag - Lieferung von Splunk Lizenzen im Auftrag der neu-itec GmbH",
+      "buyer": "neu-itec GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-28",
+      "deadlines": [
+        {
+          "date": "2027-01-28",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "619200",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/884434-2026"
+    },
+    {
+      "id": "880563-2026",
+      "title": "Germany – Software package and information systems – AutoDesk Lizenzen",
+      "buyer": "Hamburger Energienetze GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000",
+        "48300000"
+      ],
+      "value": "950689",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/880563-2026"
+    },
+    {
+      "id": "881829-2026",
+      "title": "Germany – Building installation work – MSR Schule",
+      "buyer": "Regens-Wagner-Stiftung Erlkam als Rechtsträger von Regens Wagner Rottenbuch, vertreten durch die Direktion der Regens-Wagner-Stiftungen",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-03-09",
+      "deadlines": [
+        {
+          "date": "2027-03-09",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "45300000",
+        "30232700",
+        "42967000",
+        "42961000",
+        "45315700",
+        "48921000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881829-2026"
+    },
+    {
+      "id": "880601-2026",
+      "title": "Germany – Servers – GPU-Serversystem",
+      "buyer": "Universität Koblenz",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48820000",
+        "48822000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/880601-2026"
+    },
+    {
+      "id": "882535-2026",
+      "title": "Germany – Software package and information systems – Messengerlösung",
+      "buyer": "Ministerium des Innern des Landes NRW",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-02-22",
+      "deadlines": [
+        {
+          "date": "2027-02-22",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000",
+        "48100000",
+        "48210000",
+        "48219700",
+        "48500000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/882535-2026"
+    },
+    {
+      "id": "881329-2026",
+      "title": "Germany – Software package and information systems – Rahmenvertrag für den Bezug von Softwareprodukten im Bereich Flexera",
+      "buyer": "Informationstechnikzentrum Bund (ITZBund)",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-13",
+      "deadlines": [
+        {
+          "date": "2027-01-13",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881329-2026"
+    },
+    {
+      "id": "881216-2026",
+      "title": "Germany – Network infrastructure – Rahmenvereinbarung Cisco",
+      "buyer": "Land Baden-Württemberg vertreten durch die IT Baden-Württemberg",
+      "buyer_country": "DEU",
+      "published": "2026-12-18",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "32424000",
+        "32413100",
+        "32422000",
+        "32428000",
+        "48219500",
+        "72260000"
+      ],
+      "value": "1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/881216-2026"
     },
     {
       "id": "883675-2026",
@@ -2935,124 +3053,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/883992-2026"
-    },
-    {
-      "id": "880601-2026",
-      "title": "Germany – Servers – GPU-Serversystem",
-      "buyer": "Universität Koblenz",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48820000",
-        "48822000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/880601-2026"
-    },
-    {
-      "id": "881329-2026",
-      "title": "Germany – Software package and information systems – Rahmenvertrag für den Bezug von Softwareprodukten im Bereich Flexera",
-      "buyer": "Informationstechnikzentrum Bund (ITZBund)",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-13",
-      "deadlines": [
-        {
-          "date": "2027-01-13",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881329-2026"
-    },
-    {
-      "id": "881216-2026",
-      "title": "Germany – Network infrastructure – Rahmenvereinbarung Cisco",
-      "buyer": "Land Baden-Württemberg vertreten durch die IT Baden-Württemberg",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "32424000",
-        "32413100",
-        "32422000",
-        "32428000",
-        "48219500",
-        "72260000"
-      ],
-      "value": "1",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881216-2026"
-    },
-    {
-      "id": "882535-2026",
-      "title": "Germany – Software package and information systems – Messengerlösung",
-      "buyer": "Ministerium des Innern des Landes NRW",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-02-22",
-      "deadlines": [
-        {
-          "date": "2027-02-22",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000",
-        "48100000",
-        "48210000",
-        "48219700",
-        "48500000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/882535-2026"
-    },
-    {
-      "id": "881829-2026",
-      "title": "Germany – Building installation work – MSR Schule",
-      "buyer": "Regens-Wagner-Stiftung Erlkam als Rechtsträger von Regens Wagner Rottenbuch, vertreten durch die Direktion der Regens-Wagner-Stiftungen",
-      "buyer_country": "DEU",
-      "published": "2026-12-18",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-03-09",
-      "deadlines": [
-        {
-          "date": "2027-03-09",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "45300000",
-        "30232700",
-        "42967000",
-        "42961000",
-        "45315700",
-        "48921000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/881829-2026"
     },
     {
       "id": "875567-2026",
@@ -4015,9 +4015,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/876246-2026"
     },
     {
-      "id": "877366-2026",
-      "title": "Germany – Software package and information systems – Rahmenvereinbarung Zedal-Online-Dienste",
-      "buyer": "Die Autobahn GmbH des Bundes",
+      "id": "879609-2026",
+      "title": "Germany – Software package and information systems – 62-2026-688-EA Verlängerung Maintenance von Citrix-Lizenzen",
+      "buyer": "Stadt Regensburg",
       "buyer_country": "DEU",
       "published": "2026-12-17",
       "notice_type": "can-standard",
@@ -4027,9 +4027,9 @@
       "cpv": [
         "48000000"
       ],
-      "value": "",
+      "value": "358368.41",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/877366-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/879609-2026"
     },
     {
       "id": "877629-2026",
@@ -4054,6 +4054,81 @@
       "value": "449970",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/877629-2026"
+    },
+    {
+      "id": "879192-2026",
+      "title": "Germany – Document creation software package – Quadient-Inspire Flex On-premise",
+      "buyer": "Verwaltungs-Berufsgenossenschaft (VBG) - Hauptverwaltung Hamburg",
+      "buyer_country": "DEU",
+      "published": "2026-12-17",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48310000",
+        "48311000"
+      ],
+      "value": "681729.26",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/879192-2026"
+    },
+    {
+      "id": "877366-2026",
+      "title": "Germany – Software package and information systems – Rahmenvereinbarung Zedal-Online-Dienste",
+      "buyer": "Die Autobahn GmbH des Bundes",
+      "buyer_country": "DEU",
+      "published": "2026-12-17",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/877366-2026"
+    },
+    {
+      "id": "879918-2026",
+      "title": "Germany – Software package and information systems – Neubeschaffung eines steuerlichen Fachinformationssystems",
+      "buyer": "Technisches Finanzamt Cottbus",
+      "buyer_country": "DEU",
+      "published": "2026-12-17",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/879918-2026"
+    },
+    {
+      "id": "875973-2026",
+      "title": "Germany – Software package and information systems – IT-gestützte Logistik",
+      "buyer": "DB Fahrwegdienste GmbH (Bukr 5G)",
+      "buyer_country": "DEU",
+      "published": "2026-12-17",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-20",
+      "deadlines": [
+        {
+          "date": "2027-01-20",
+          "kind": "participation",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/875973-2026"
     },
     {
       "id": "876093-2026",
@@ -4090,32 +4165,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/875804-2026"
     },
     {
-      "id": "875973-2026",
-      "title": "Germany – Software package and information systems – IT-gestützte Logistik",
-      "buyer": "DB Fahrwegdienste GmbH (Bukr 5G)",
-      "buyer_country": "DEU",
-      "published": "2026-12-17",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-20",
-      "deadlines": [
-        {
-          "date": "2027-01-20",
-          "kind": "participation",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/875973-2026"
-    },
-    {
-      "id": "879609-2026",
-      "title": "Germany – Software package and information systems – 62-2026-688-EA Verlängerung Maintenance von Citrix-Lizenzen",
-      "buyer": "Stadt Regensburg",
+      "id": "876611-2026",
+      "title": "Germany – Industry specific software package – Software für Bauwerksprüfung",
+      "buyer": "Die Autobahn GmbH des Bundes",
       "buyer_country": "DEU",
       "published": "2026-12-17",
       "notice_type": "can-standard",
@@ -4123,46 +4175,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
-      ],
-      "value": "358368.41",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/879609-2026"
-    },
-    {
-      "id": "879192-2026",
-      "title": "Germany – Document creation software package – Quadient-Inspire Flex On-premise",
-      "buyer": "Verwaltungs-Berufsgenossenschaft (VBG) - Hauptverwaltung Hamburg",
-      "buyer_country": "DEU",
-      "published": "2026-12-17",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48310000",
-        "48311000"
-      ],
-      "value": "681729.26",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/879192-2026"
-    },
-    {
-      "id": "879918-2026",
-      "title": "Germany – Software package and information systems – Neubeschaffung eines steuerlichen Fachinformationssystems",
-      "buyer": "Technisches Finanzamt Cottbus",
-      "buyer_country": "DEU",
-      "published": "2026-12-17",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
+        "48100000"
       ],
       "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/879918-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/876611-2026"
     },
     {
       "id": "877530-2026",
@@ -4189,9 +4206,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/877530-2026"
     },
     {
-      "id": "875220-2026",
-      "title": "Germany – Software package and information systems – Verlängerung der Herstellerwartung (Support) und der Software-Subskriptionen (Security-Lizenzen) für die Check Point Security Gateways",
-      "buyer": "Universitätsklinikum Essen, AöR",
+      "id": "877555-2026",
+      "title": "Germany – Duplicating machines – Überlassung, Versorgung, Wartung und Service von zentralen Drucksystemen in der Hausdruckerei",
+      "buyer": "Landratsamt Rhein-Neckar-Kreis",
       "buyer_country": "DEU",
       "published": "2026-12-17",
       "notice_type": "can-standard",
@@ -4199,11 +4216,38 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
+        "30121400",
+        "30121430",
+        "30120000",
+        "48773000",
+        "30232100"
+      ],
+      "value": "339796.22",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/877555-2026"
+    },
+    {
+      "id": "875717-2026",
+      "title": "Germany – Printer servers – Rahmenvertrag managed print services",
+      "buyer": "Landeshauptstadt Düsseldorf, Der Oberbürgermeister, Amt für Recht, Vergabe und Versicherungen, Zentrale Vergabestelle",
+      "buyer_country": "DEU",
+      "published": "2026-12-17",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2026-12-23",
+      "deadlines": [
+        {
+          "date": "2026-12-23",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48824000"
       ],
       "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/875220-2026"
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/875717-2026"
     },
     {
       "id": "875554-2026",
@@ -4227,23 +4271,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/875554-2026"
-    },
-    {
-      "id": "876611-2026",
-      "title": "Germany – Industry specific software package – Software für Bauwerksprüfung",
-      "buyer": "Die Autobahn GmbH des Bundes",
-      "buyer_country": "DEU",
-      "published": "2026-12-17",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48100000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/876611-2026"
     },
     {
       "id": "870789-2026",
@@ -5380,32 +5407,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/872326-2026"
     },
     {
-      "id": "872085-2026",
-      "title": "Germany – Training software package – Einführung und Betrieb eines zentralen Lernmanagementsystems",
-      "buyer": "Stadt Dorsten",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-22",
-      "deadlines": [
-        {
-          "date": "2026-12-22",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48931000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/872085-2026"
-    },
-    {
-      "id": "874785-2026",
-      "title": "Germany – Software package and information systems – VMware Lizenzen",
-      "buyer": "Kliniken der Stadt Köln gGmbH",
+      "id": "871000-2026",
+      "title": "Germany – Software package and information systems – Verlängerung Veeam Backup Lizenzen (Subskription 5 Jahre)",
+      "buyer": "Universitätsklinikum Tübingen - Abt. D4",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "can-standard",
@@ -5415,9 +5419,56 @@
       "cpv": [
         "48000000"
       ],
-      "value": "0.01",
+      "value": "535492",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/874785-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/871000-2026"
+    },
+    {
+      "id": "872824-2026",
+      "title": "Germany – Software package and information systems – Lieferung/Verlängerung von Atlassian Data Center Produkten",
+      "buyer": "Deutscher Wetterdienst",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-15",
+      "deadlines": [
+        {
+          "date": "2027-01-15",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/872824-2026"
+    },
+    {
+      "id": "873230-2026",
+      "title": "Germany – Networking software package – 62-2026-938-EA Rahmenvereinbarung Cisco Enterpriseagreement",
+      "buyer": "Stadt Regensburg",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-14",
+      "deadlines": [
+        {
+          "date": "2027-01-14",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48210000",
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/873230-2026"
     },
     {
       "id": "873236-2026",
@@ -5470,9 +5521,32 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/873779-2026"
     },
     {
-      "id": "871000-2026",
-      "title": "Germany – Software package and information systems – Verlängerung Veeam Backup Lizenzen (Subskription 5 Jahre)",
-      "buyer": "Universitätsklinikum Tübingen - Abt. D4",
+      "id": "874067-2026",
+      "title": "Germany – Servers – Rahmenvereinbarung über x86-Serverhardware",
+      "buyer": "Landesbetrieb Information und Technik NRW",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-05",
+      "deadlines": [
+        {
+          "date": "2027-01-05",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48820000"
+      ],
+      "value": "54000000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/874067-2026"
+    },
+    {
+      "id": "874785-2026",
+      "title": "Germany – Software package and information systems – VMware Lizenzen",
+      "buyer": "Kliniken der Stadt Köln gGmbH",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "can-standard",
@@ -5482,9 +5556,9 @@
       "cpv": [
         "48000000"
       ],
-      "value": "535492",
+      "value": "0.01",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/871000-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/874785-2026"
     },
     {
       "id": "872865-2026",
@@ -5502,29 +5576,6 @@
       "value": "431497.8",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/872865-2026"
-    },
-    {
-      "id": "872824-2026",
-      "title": "Germany – Software package and information systems – Lieferung/Verlängerung von Atlassian Data Center Produkten",
-      "buyer": "Deutscher Wetterdienst",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-15",
-      "deadlines": [
-        {
-          "date": "2027-01-15",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/872824-2026"
     },
     {
       "id": "873088-2026",
@@ -5550,56 +5601,55 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/873088-2026"
     },
     {
-      "id": "873230-2026",
-      "title": "Germany – Networking software package – 62-2026-938-EA Rahmenvereinbarung Cisco Enterpriseagreement",
-      "buyer": "Stadt Regensburg",
+      "id": "872085-2026",
+      "title": "Germany – Training software package – Einführung und Betrieb eines zentralen Lernmanagementsystems",
+      "buyer": "Stadt Dorsten",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-14",
+      "deadline": "2026-12-22",
       "deadlines": [
         {
-          "date": "2027-01-14",
+          "date": "2026-12-22",
           "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "48210000",
-        "48000000"
+        "48931000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/873230-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/872085-2026"
     },
     {
-      "id": "874067-2026",
-      "title": "Germany – Servers – Rahmenvereinbarung über x86-Serverhardware",
-      "buyer": "Landesbetrieb Information und Technik NRW",
+      "id": "873360-2026",
+      "title": "Germany – Facilities management software package – Beschaffung und Einführung einer CAFM-Software (Computer Aided Facility Management) für das Saarland",
+      "buyer": "Das Saarland, Bedarfsstelle: Ministerium für Inneres, Bauen und Sport, vertr. d.d. Ministerium für Wirtschaft, Innovation, Digitales und Energie, vertr. d.d. IT-Dienstleistungszentrum (IT-DLZ)",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-05",
+      "deadline": "2026-12-21",
       "deadlines": [
         {
-          "date": "2027-01-05",
-          "kind": "tender",
+          "date": "2026-12-21",
+          "kind": "participation",
           "lot": ""
         }
       ],
       "cpv": [
-        "48820000"
+        "48421000"
       ],
-      "value": "54000000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/874067-2026"
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/873360-2026"
     },
     {
-      "id": "871046-2026",
-      "title": "Germany – Library software package – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote",
-      "buyer": "Forschungszentrum Jülich GmbH",
+      "id": "873516-2026",
+      "title": "Germany – Software package and information systems – 1733-MB-Juristische Fachpublikation (Beck)",
+      "buyer": "BWI GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "can-standard",
@@ -5607,11 +5657,12 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48160000"
+        "48000000",
+        "48100000"
       ],
-      "value": "407481.93",
+      "value": "400530",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/871046-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/873516-2026"
     },
     {
       "id": "874739-2026",
@@ -5655,24 +5706,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/872210-2026"
     },
     {
-      "id": "873516-2026",
-      "title": "Germany – Software package and information systems – 1733-MB-Juristische Fachpublikation (Beck)",
-      "buyer": "BWI GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000",
-        "48100000"
-      ],
-      "value": "400530",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/873516-2026"
-    },
-    {
       "id": "873128-2026",
       "title": "Germany – Software package and information systems – Eviden Access Management",
       "buyer": "DRV Bund Einkaufsmanagement",
@@ -5708,27 +5741,107 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/873061-2026"
     },
     {
-      "id": "873360-2026",
-      "title": "Germany – Facilities management software package – Beschaffung und Einführung einer CAFM-Software (Computer Aided Facility Management) für das Saarland",
-      "buyer": "Das Saarland, Bedarfsstelle: Ministerium für Inneres, Bauen und Sport, vertr. d.d. Ministerium für Wirtschaft, Innovation, Digitales und Energie, vertr. d.d. IT-Dienstleistungszentrum (IT-DLZ)",
+      "id": "871046-2026",
+      "title": "Germany – Library software package – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote",
+      "buyer": "Forschungszentrum Jülich GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48160000"
+      ],
+      "value": "407481.93",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/871046-2026"
+    },
+    {
+      "id": "872191-2026",
+      "title": "Germany – Software package and information systems – Mitarbeitendenportal (Intranet)",
+      "buyer": "Nord Ost West Informationstechnik GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/872191-2026"
+    },
+    {
+      "id": "874182-2026",
+      "title": "Germany – Software package and information systems – Zeitliche Überlassung von Acrobat Lizenzen",
+      "buyer": "Gemeinsamer Bundesausschuss",
       "buyer_country": "DEU",
       "published": "2026-12-16",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2026-12-21",
+      "deadline": "2027-01-27",
       "deadlines": [
         {
-          "date": "2026-12-21",
-          "kind": "participation",
+          "date": "2027-01-27",
+          "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "48421000"
+        "48000000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/873360-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/874182-2026"
+    },
+    {
+      "id": "872733-2026",
+      "title": "Germany – Software package and information systems – Rahmenvereinbarung Adobe ETLA",
+      "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2026-12-23",
+      "deadlines": [
+        {
+          "date": "2026-12-23",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/872733-2026"
+    },
+    {
+      "id": "872818-2026",
+      "title": "Germany – Software package and information systems – Beschaffung Server- und Infrastrukturkomponenten im Auftrag der neu-itec GmbH",
+      "buyer": "neu-itec GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-16",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-26",
+      "deadlines": [
+        {
+          "date": "2027-01-26",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "2525200",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/872818-2026"
     },
     {
       "id": "873253-2026",
@@ -5755,46 +5868,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/873253-2026"
     },
     {
-      "id": "872733-2026",
-      "title": "Germany – Software package and information systems – Rahmenvereinbarung Adobe ETLA",
-      "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-23",
-      "deadlines": [
-        {
-          "date": "2026-12-23",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/872733-2026"
-    },
-    {
-      "id": "872191-2026",
-      "title": "Germany – Software package and information systems – Mitarbeitendenportal (Intranet)",
-      "buyer": "Nord Ost West Informationstechnik GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/872191-2026"
-    },
-    {
       "id": "870732-2026",
       "title": "Germany – Software package and information systems – Atlassian Lizenzen",
       "buyer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern",
@@ -5810,52 +5883,6 @@
       "value": "0.01",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/870732-2026"
-    },
-    {
-      "id": "874182-2026",
-      "title": "Germany – Software package and information systems – Zeitliche Überlassung von Acrobat Lizenzen",
-      "buyer": "Gemeinsamer Bundesausschuss",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-27",
-      "deadlines": [
-        {
-          "date": "2027-01-27",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/874182-2026"
-    },
-    {
-      "id": "872818-2026",
-      "title": "Germany – Software package and information systems – Beschaffung Server- und Infrastrukturkomponenten im Auftrag der neu-itec GmbH",
-      "buyer": "neu-itec GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-16",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-26",
-      "deadlines": [
-        {
-          "date": "2027-01-26",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "2525200",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/872818-2026"
     },
     {
       "id": "869010-2026",
@@ -6131,6 +6158,35 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/868923-2026"
     },
     {
+      "id": "870403-2026",
+      "title": "Germany – Electrical signalling equipment for railways – Beschaffung von BÜ und Stellwerkstechnik Str. 9111 und 9170",
+      "buyer": "Schieneninfrastruktur Ost-Niedersachsen GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-15",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-21",
+      "deadlines": [
+        {
+          "date": "2027-01-21",
+          "kind": "participation",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "34632200",
+        "45234115",
+        "48140000",
+        "45234140",
+        "34944000",
+        "34943000",
+        "34632300"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870403-2026"
+    },
+    {
       "id": "869192-2026",
       "title": "Germany – Facilities management software package – Beschaffung und Einführung einer CAFM-Software (Computer Aided Facility Management) für das Saarland",
       "buyer": "Das Saarland, Bedarfsstelle: Ministerium für Inneres, Bauen und Sport, vertr. d.d. Ministerium für Wirtschaft, Innovation, Digitales und Energie, vertr. d.d. IT-Dienstleistungszentrum (IT-DLZ)",
@@ -6179,35 +6235,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/869681-2026"
-    },
-    {
-      "id": "870403-2026",
-      "title": "Germany – Electrical signalling equipment for railways – Beschaffung von BÜ und Stellwerkstechnik Str. 9111 und 9170",
-      "buyer": "Schieneninfrastruktur Ost-Niedersachsen GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-15",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-21",
-      "deadlines": [
-        {
-          "date": "2027-01-21",
-          "kind": "participation",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "34632200",
-        "45234115",
-        "48140000",
-        "45234140",
-        "34944000",
-        "34943000",
-        "34632300"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/870403-2026"
     },
     {
       "id": "868421-2026",
@@ -7008,42 +7035,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/864626-2026"
     },
     {
-      "id": "866317-2026",
-      "title": "Germany – Industrial control software package – Einführung und Betrieb eines Content Management System inkl. Hintergrundsystem für Fahrgastinformations-Anzeiger (FGA), inklusive Servicevertrag über 10 Jahre",
-      "buyer": "Kölner Verkehrs-Betriebe AG",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48150000",
-        "48100000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/866317-2026"
-    },
-    {
-      "id": "865582-2026",
-      "title": "Germany – Software package and information systems – Matrix42 Lizenzen",
-      "buyer": "IT des Bezirks Oberbayern GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000",
-        "48517000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/865582-2026"
-    },
-    {
       "id": "868033-2026",
       "title": "Germany – Software package and information systems – Miete Softwarelizenzen DameWare Mini RC",
       "buyer": "Nord Ost West Informationstechnik GmbH",
@@ -7065,6 +7056,24 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/868033-2026"
+    },
+    {
+      "id": "865582-2026",
+      "title": "Germany – Software package and information systems – Matrix42 Lizenzen",
+      "buyer": "IT des Bezirks Oberbayern GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000",
+        "48517000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/865582-2026"
     },
     {
       "id": "866967-2026",
@@ -7089,6 +7098,105 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/866967-2026"
+    },
+    {
+      "id": "866317-2026",
+      "title": "Germany – Industrial control software package – Einführung und Betrieb eines Content Management System inkl. Hintergrundsystem für Fahrgastinformations-Anzeiger (FGA), inklusive Servicevertrag über 10 Jahre",
+      "buyer": "Kölner Verkehrs-Betriebe AG",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48150000",
+        "48100000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/866317-2026"
+    },
+    {
+      "id": "864656-2026",
+      "title": "Germany – Electrical installation work – Ertüchtigung / Erweiterung Kläranlage, Elektrotechnik",
+      "buyer": "Abwasserzweckverband Donnsberggruppe",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "45310000",
+        "45311000",
+        "45315100",
+        "45315600",
+        "45315700",
+        "45317100",
+        "45317400",
+        "48600000"
+      ],
+      "value": "1455142",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864656-2026"
+    },
+    {
+      "id": "868100-2026",
+      "title": "Germany – License management software package – Rahmenvereinbarung Snow",
+      "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48218000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/868100-2026"
+    },
+    {
+      "id": "867275-2026",
+      "title": "Germany – Software package and information systems – BM2026183 Patchmanagement Tanium",
+      "buyer": "BITMARCK",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-11",
+      "deadlines": [
+        {
+          "date": "2027-01-11",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "3770000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/867275-2026"
+    },
+    {
+      "id": "867831-2026",
+      "title": "Germany – Software package and information systems – SW20260930-023927 Supportverlängerung für die BPKI-Infrastruktur",
+      "buyer": "Bayerisches Landesamt für Digitalisierung, Breitband und Vermessung",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/867831-2026"
     },
     {
       "id": "868257-2026",
@@ -7132,87 +7240,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/864937-2026"
     },
     {
-      "id": "868100-2026",
-      "title": "Germany – License management software package – Rahmenvereinbarung Snow",
-      "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48218000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868100-2026"
-    },
-    {
-      "id": "864656-2026",
-      "title": "Germany – Electrical installation work – Ertüchtigung / Erweiterung Kläranlage, Elektrotechnik",
-      "buyer": "Abwasserzweckverband Donnsberggruppe",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "45310000",
-        "45311000",
-        "45315100",
-        "45315600",
-        "45315700",
-        "45317100",
-        "45317400",
-        "48600000"
-      ],
-      "value": "1455142",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/864656-2026"
-    },
-    {
-      "id": "867831-2026",
-      "title": "Germany – Software package and information systems – SW20260930-023927 Supportverlängerung für die BPKI-Infrastruktur",
-      "buyer": "Bayerisches Landesamt für Digitalisierung, Breitband und Vermessung",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "1",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/867831-2026"
-    },
-    {
-      "id": "867275-2026",
-      "title": "Germany – Software package and information systems – BM2026183 Patchmanagement Tanium",
-      "buyer": "BITMARCK",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-11",
-      "deadlines": [
-        {
-          "date": "2027-01-11",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "3770000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/867275-2026"
-    },
-    {
       "id": "867513-2026",
       "title": "Germany – Software package utilities – Software für computerunterstützte Übersetzung inkl. Pflegeleistungen sowie zugehörige Dienstleistungen",
       "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
@@ -7235,6 +7262,57 @@
       "value": "5800000",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/867513-2026"
+    },
+    {
+      "id": "865359-2026",
+      "title": "Germany – Servers – Lieferung Servertechnik zur Erweiterung der vorhandenen Server-Infrastruktur für die Servervirtualisierung",
+      "buyer": "Klinikum Chemnitz gGmbH, c/o Klinikum Chemnitz Logistik- u. Wirtschaftsgesellschaft mbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48820000"
+      ],
+      "value": "411377",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/865359-2026"
+    },
+    {
+      "id": "866681-2026",
+      "title": "Germany – Networking, Internet and intranet software package – Erneuerung eines EA-Vertrags zur Beschaffung von Microsoft Lizenzen",
+      "buyer": "Landratsamt Mittelsachsen",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48200000"
+      ],
+      "value": "1237699.81",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/866681-2026"
+    },
+    {
+      "id": "866896-2026",
+      "title": "Germany – Software package and information systems – Lizenzen",
+      "buyer": "Bundesamt für den Militärischen Abschirmdienst",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-modif",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/866896-2026"
     },
     {
       "id": "865004-2026",
@@ -7260,74 +7338,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/865004-2026"
     },
     {
-      "id": "865578-2026",
-      "title": "Germany – Foreign language translation software package – KI-Übersetzungstool für Einfache Sprache als Websiteintegration",
-      "buyer": "Dataport AöR",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48740000"
-      ],
-      "value": "60000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/865578-2026"
-    },
-    {
-      "id": "865359-2026",
-      "title": "Germany – Servers – Lieferung Servertechnik zur Erweiterung der vorhandenen Server-Infrastruktur für die Servervirtualisierung",
-      "buyer": "Klinikum Chemnitz gGmbH, c/o Klinikum Chemnitz Logistik- u. Wirtschaftsgesellschaft mbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48820000"
-      ],
-      "value": "411377",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/865359-2026"
-    },
-    {
-      "id": "866896-2026",
-      "title": "Germany – Software package and information systems – Lizenzen",
-      "buyer": "Bundesamt für den Militärischen Abschirmdienst",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-modif",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/866896-2026"
-    },
-    {
-      "id": "866681-2026",
-      "title": "Germany – Networking, Internet and intranet software package – Erneuerung eines EA-Vertrags zur Beschaffung von Microsoft Lizenzen",
-      "buyer": "Landratsamt Mittelsachsen",
-      "buyer_country": "DEU",
-      "published": "2026-12-14",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48200000"
-      ],
-      "value": "1237699.81",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/866681-2026"
-    },
-    {
       "id": "867706-2026",
       "title": "Germany – Office and computing machinery, equipment and supplies except furniture and software packages – ST 26040 Vertrag über Erneuerung der Hard- und Softwareausstattung für das Inhouse-Druckzentrum des Rhein-Kreises Neuss – Produktionssysteme und Workflow-Management",
       "buyer": "Rhein-Kreis Neuss - Die Landrätin - Zentrales Vergabemanagement",
@@ -7346,6 +7356,23 @@
       "value": "189144",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/867706-2026"
+    },
+    {
+      "id": "865578-2026",
+      "title": "Germany – Foreign language translation software package – KI-Übersetzungstool für Einfache Sprache als Websiteintegration",
+      "buyer": "Dataport AöR",
+      "buyer_country": "DEU",
+      "published": "2026-12-14",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48740000"
+      ],
+      "value": "60000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/865578-2026"
     },
     {
       "id": "863868-2026",
@@ -8324,9 +8351,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/863689-2026"
     },
     {
-      "id": "863628-2026",
-      "title": "Germany – Procurement software package – Beschaffung einer ganzheitlichen Verhandlungsplattform als Software as a Service",
-      "buyer": "Deutsche Bahn AG Konzernleitung (Bukr 10)",
+      "id": "863051-2026",
+      "title": "Germany – Software package and information systems – Vergabe zu: 1002100842 Crowd Strike 2027",
+      "buyer": "Landeskriminalamt Nordrhein-Westfalen",
       "buyer_country": "DEU",
       "published": "2026-12-11",
       "notice_type": "can-standard",
@@ -8334,11 +8361,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48490000"
+        "48000000"
       ],
-      "value": "0",
+      "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/863628-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/863051-2026"
     },
     {
       "id": "863276-2026",
@@ -8356,6 +8383,23 @@
       "value": "1040000",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/863276-2026"
+    },
+    {
+      "id": "863628-2026",
+      "title": "Germany – Procurement software package – Beschaffung einer ganzheitlichen Verhandlungsplattform als Software as a Service",
+      "buyer": "Deutsche Bahn AG Konzernleitung (Bukr 10)",
+      "buyer_country": "DEU",
+      "published": "2026-12-11",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48490000"
+      ],
+      "value": "0",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/863628-2026"
     },
     {
       "id": "860813-2026",
@@ -8392,29 +8436,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/861010-2026"
     },
     {
-      "id": "861342-2026",
-      "title": "Germany – Servers – Fraunhofer-Gesellschaft \"Rahmenvereinbarung Server 2026 RV-OV PR1246890\"",
-      "buyer": "Fraunhofer ITEM",
-      "buyer_country": "DEU",
-      "published": "2026-12-11",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-24",
-      "deadlines": [
-        {
-          "date": "2027-01-24",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48820000"
-      ],
-      "value": "108000000",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/861342-2026"
-    },
-    {
       "id": "861291-2026",
       "title": "Germany – Endoscopy, endosurgery devices – Ausstattung Endoskopie im Rahmen von ZISMed",
       "buyer": "Universitätsklinikum Schleswig-Holstein AöR",
@@ -8441,44 +8462,27 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/861291-2026"
     },
     {
-      "id": "863051-2026",
-      "title": "Germany – Software package and information systems – Vergabe zu: 1002100842 Crowd Strike 2027",
-      "buyer": "Landeskriminalamt Nordrhein-Westfalen",
-      "buyer_country": "DEU",
-      "published": "2026-12-11",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/863051-2026"
-    },
-    {
-      "id": "863416-2026",
-      "title": "Germany – License management software package – KDOEK-1228 Upgrade Verlängerung Atlassian Lizenzen",
-      "buyer": "Zweckverband Kommunale Datenverarbeitung Oldenburg (KDO)",
+      "id": "861342-2026",
+      "title": "Germany – Servers – Fraunhofer-Gesellschaft \"Rahmenvereinbarung Server 2026 RV-OV PR1246890\"",
+      "buyer": "Fraunhofer ITEM",
       "buyer_country": "DEU",
       "published": "2026-12-11",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-12",
+      "deadline": "2027-01-24",
       "deadlines": [
         {
-          "date": "2027-01-12",
+          "date": "2027-01-24",
           "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "48218000"
+        "48820000"
       ],
-      "value": "227000",
+      "value": "108000000",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/863416-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/861342-2026"
     },
     {
       "id": "862720-2026",
@@ -8503,6 +8507,29 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/862720-2026"
+    },
+    {
+      "id": "863416-2026",
+      "title": "Germany – License management software package – KDOEK-1228 Upgrade Verlängerung Atlassian Lizenzen",
+      "buyer": "Zweckverband Kommunale Datenverarbeitung Oldenburg (KDO)",
+      "buyer_country": "DEU",
+      "published": "2026-12-11",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-12",
+      "deadlines": [
+        {
+          "date": "2027-01-12",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48218000"
+      ],
+      "value": "227000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/863416-2026"
     },
     {
       "id": "862755-2026",
@@ -8600,9 +8627,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/861564-2026"
     },
     {
-      "id": "864300-2026",
-      "title": "Germany – Software package and information systems – Atlassian Lizenzen",
-      "buyer": "MD-IT GmbH",
+      "id": "861622-2026",
+      "title": "Germany – Industry specific software package – 3-Jahreslizenz Cadence/Simuneer Fidelity",
+      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
       "buyer_country": "DEU",
       "published": "2026-12-11",
       "notice_type": "can-standard",
@@ -8610,11 +8637,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
+        "48100000"
       ],
-      "value": "595920",
+      "value": "333491.26",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/864300-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/861622-2026"
     },
     {
       "id": "860942-2026",
@@ -8651,9 +8678,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/861915-2026"
     },
     {
-      "id": "861622-2026",
-      "title": "Germany – Industry specific software package – 3-Jahreslizenz Cadence/Simuneer Fidelity",
-      "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+      "id": "864300-2026",
+      "title": "Germany – Software package and information systems – Atlassian Lizenzen",
+      "buyer": "MD-IT GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-11",
       "notice_type": "can-standard",
@@ -8661,11 +8688,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48100000"
+        "48000000"
       ],
-      "value": "333491.26",
+      "value": "595920",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/861622-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/864300-2026"
     },
     {
       "id": "857745-2026",
@@ -8798,30 +8825,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/859235-2026"
     },
     {
-      "id": "857211-2026",
-      "title": "Germany – Construction work – Mess-, Steuerungs- und Regelungstechnik",
-      "buyer": "ringberlin Halle 2 Projektgesellschaft GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-10",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-11",
-      "deadlines": [
-        {
-          "date": "2027-01-11",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "45000000",
-        "48921000"
-      ],
-      "value": "0.01",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/857211-2026"
-    },
-    {
       "id": "860207-2026",
       "title": "Germany – Library software package – Verlängerung EVB-IT Pflegevertrag SISIS SunRise",
       "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
@@ -8839,26 +8842,21 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/860207-2026"
     },
     {
-      "id": "859102-2026",
-      "title": "Germany – Software-related services – Erstellung des Fachverfahrens KESS",
-      "buyer": "Informationstechnikzentrum Bund (ITZBund)",
+      "id": "859865-2026",
+      "title": "Germany – Software package and information systems – 2026-107-SL",
+      "buyer": "AOK Niedersachsen. Die Gesundheitskasse.",
       "buyer_country": "DEU",
       "published": "2026-12-10",
-      "notice_type": "can-standard",
-      "stage": "result",
+      "notice_type": "veat",
+      "stage": "other",
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "72260000",
-        "48412000",
-        "72000000",
-        "72212410",
-        "48441000",
-        "72265000"
+        "48000000"
       ],
       "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/859102-2026"
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/859865-2026"
     },
     {
       "id": "858070-2026",
@@ -8913,26 +8911,33 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/858326-2026"
     },
     {
-      "id": "859865-2026",
-      "title": "Germany – Software package and information systems – 2026-107-SL",
-      "buyer": "AOK Niedersachsen. Die Gesundheitskasse.",
+      "id": "857211-2026",
+      "title": "Germany – Construction work – Mess-, Steuerungs- und Regelungstechnik",
+      "buyer": "ringberlin Halle 2 Projektgesellschaft GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-10",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-11",
+      "deadlines": [
+        {
+          "date": "2027-01-11",
+          "kind": "tender",
+          "lot": ""
+        }
       ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/859865-2026"
+      "cpv": [
+        "45000000",
+        "48921000"
+      ],
+      "value": "0.01",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/857211-2026"
     },
     {
-      "id": "860555-2026",
-      "title": "Germany – Networks – Erneuerung Netzwerkhardware",
-      "buyer": "Universitätsklinikum Düsseldorf",
+      "id": "859102-2026",
+      "title": "Germany – Software-related services – Erstellung des Fachverfahrens KESS",
+      "buyer": "Informationstechnikzentrum Bund (ITZBund)",
       "buyer_country": "DEU",
       "published": "2026-12-10",
       "notice_type": "can-standard",
@@ -8940,13 +8945,16 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "32400000",
-        "32428000",
-        "48821000"
+        "72260000",
+        "48412000",
+        "72000000",
+        "72212410",
+        "48441000",
+        "72265000"
       ],
       "value": "",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/860555-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/859102-2026"
     },
     {
       "id": "858690-2026",
@@ -8972,23 +8980,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/858690-2026"
     },
     {
-      "id": "857813-2026",
-      "title": "Germany – Software package and information systems – 2026-113-SL",
-      "buyer": "AOK Niedersachsen. Die Gesundheitskasse.",
-      "buyer_country": "DEU",
-      "published": "2026-12-10",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/857813-2026"
-    },
-    {
       "id": "860059-2026",
       "title": "Germany – Computer servers – Lieferung, Installation und Inbetriebnahme eines Compute-Knotens im HPC-RAMSES-Cluster für das NCT West, Campus Köln",
       "buyer": "Deutsches Krebsforschungszentrum",
@@ -9004,6 +8995,42 @@
       "value": "336260",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/860059-2026"
+    },
+    {
+      "id": "860555-2026",
+      "title": "Germany – Networks – Erneuerung Netzwerkhardware",
+      "buyer": "Universitätsklinikum Düsseldorf",
+      "buyer_country": "DEU",
+      "published": "2026-12-10",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "32400000",
+        "32428000",
+        "48821000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/860555-2026"
+    },
+    {
+      "id": "857813-2026",
+      "title": "Germany – Software package and information systems – 2026-113-SL",
+      "buyer": "AOK Niedersachsen. Die Gesundheitskasse.",
+      "buyer_country": "DEU",
+      "published": "2026-12-10",
+      "notice_type": "veat",
+      "stage": "other",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/857813-2026"
     },
     {
       "id": "858013-2026",
@@ -9029,9 +9056,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/858013-2026"
     },
     {
-      "id": "859941-2026",
-      "title": "Germany – Accounting software package – Thüringer Landgesellschaft mbH - Einführung eines neuen Finanzbuchhaltungs-Systems",
-      "buyer": "Thüringer Landgesellschaft mbH",
+      "id": "858434-2026",
+      "title": "Germany – Software package and information systems – Videowall Nautische Zentrale Hafen Hamburg",
+      "buyer": "Hamburg Port Authority AöR",
       "buyer_country": "DEU",
       "published": "2026-12-10",
       "notice_type": "can-standard",
@@ -9039,11 +9066,28 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48443000"
+        "48000000"
       ],
-      "value": "411106",
+      "value": "0.01",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/859941-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/858434-2026"
+    },
+    {
+      "id": "858518-2026",
+      "title": "Germany – Software package and information systems – 125 AutoDesk AEC-Col. Lizenzen und Subscription",
+      "buyer": "Bau- und Liegenschaftsbetrieb NRW Zentrale",
+      "buyer_country": "DEU",
+      "published": "2026-12-10",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/858518-2026"
     },
     {
       "id": "859154-2026",
@@ -9064,9 +9108,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/859154-2026"
     },
     {
-      "id": "858518-2026",
-      "title": "Germany – Software package and information systems – 125 AutoDesk AEC-Col. Lizenzen und Subscription",
-      "buyer": "Bau- und Liegenschaftsbetrieb NRW Zentrale",
+      "id": "859941-2026",
+      "title": "Germany – Accounting software package – Thüringer Landgesellschaft mbH - Einführung eines neuen Finanzbuchhaltungs-Systems",
+      "buyer": "Thüringer Landgesellschaft mbH",
       "buyer_country": "DEU",
       "published": "2026-12-10",
       "notice_type": "can-standard",
@@ -9074,28 +9118,11 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
+        "48443000"
       ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/858518-2026"
-    },
-    {
-      "id": "858434-2026",
-      "title": "Germany – Software package and information systems – Videowall Nautische Zentrale Hafen Hamburg",
-      "buyer": "Hamburg Port Authority AöR",
-      "buyer_country": "DEU",
-      "published": "2026-12-10",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "0.01",
+      "value": "411106",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/858434-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/859941-2026"
     },
     {
       "id": "856006-2026",
@@ -9210,6 +9237,23 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/854705-2026"
     },
     {
+      "id": "856985-2026",
+      "title": "Germany – Security software package – Rahmenvertrag über Software und IT-Support für das SOC",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "buyer_country": "DEU",
+      "published": "2026-12-09",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48730000"
+      ],
+      "value": "0",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/856985-2026"
+    },
+    {
       "id": "855560-2026",
       "title": "Germany – Software package and information systems – Handelspartnervertrag Microsoft",
       "buyer": "Stadt Weiden i.d.OPf.",
@@ -9226,25 +9270,6 @@
       "value": "",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/855560-2026"
-    },
-    {
-      "id": "855707-2026",
-      "title": "Germany – Software package and information systems – 048 26_Erneuerung VMware Umgebung",
-      "buyer": "Klinikum St. Georg gGmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48000000",
-        "72268000",
-        "72260000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/855707-2026"
     },
     {
       "id": "856950-2026",
@@ -9296,31 +9321,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/856958-2026"
     },
     {
-      "id": "857036-2026",
-      "title": "Germany – Analytical or scientific software package – Beschaffung von 3-Jahres-Mietlizenzen CST / Opera",
-      "buyer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-19",
-      "deadlines": [
-        {
-          "date": "2027-01-19",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48461000",
-        "48000000",
-        "48321000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/857036-2026"
-    },
-    {
       "id": "856247-2026",
       "title": "Germany – Security software package – Einführung Network Detection & Response",
       "buyer": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
@@ -9347,9 +9347,9 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/856247-2026"
     },
     {
-      "id": "856985-2026",
-      "title": "Germany – Security software package – Rahmenvertrag über Software und IT-Support für das SOC",
-      "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "id": "855707-2026",
+      "title": "Germany – Software package and information systems – 048 26_Erneuerung VMware Umgebung",
+      "buyer": "Klinikum St. Georg gGmbH",
       "buyer_country": "DEU",
       "published": "2026-12-09",
       "notice_type": "can-standard",
@@ -9357,11 +9357,38 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48730000"
+        "48000000",
+        "72268000",
+        "72260000"
       ],
-      "value": "0",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/856985-2026"
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/855707-2026"
+    },
+    {
+      "id": "857036-2026",
+      "title": "Germany – Analytical or scientific software package – Beschaffung von 3-Jahres-Mietlizenzen CST / Opera",
+      "buyer": "GSI Helmholtzzentrum für Schwerionenforschung GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-09",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-19",
+      "deadlines": [
+        {
+          "date": "2027-01-19",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48461000",
+        "48000000",
+        "48321000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/857036-2026"
     },
     {
       "id": "855890-2026",
@@ -9683,24 +9710,30 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/856810-2026"
     },
     {
-      "id": "856894-2026",
-      "title": "Germany – Mechanical engineering installation works – Bf. Berlin Zoologischer Garten Garten - VE 223: Gebäudeautomation Bauabschnitte BA 1 und BA 2",
-      "buyer": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
+      "id": "854164-2026",
+      "title": "Germany – Software implementation services – Neue Gebäudeleittechnik (Managementsystem der Gebäudeautomation) einschließlich Migration und Softwarepflege – Klinikum Garmisch-Partenkirchen",
+      "buyer": "Klinikum Garmisch-Partenkirchen GmbH",
       "buyer_country": "DEU",
       "published": "2026-12-09",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "45351000",
-        "45317000",
-        "45331000",
-        "48921000"
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-11",
+      "deadlines": [
+        {
+          "date": "2027-01-11",
+          "kind": "participation",
+          "lot": ""
+        }
       ],
-      "value": "0",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/856894-2026"
+      "cpv": [
+        "72263000",
+        "48921000",
+        "72265000",
+        "72267000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/854164-2026"
     },
     {
       "id": "856879-2026",
@@ -9737,23 +9770,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/854693-2026"
     },
     {
-      "id": "854392-2026",
-      "title": "Germany – Industry specific software package – SAP Rise & Successfactors",
-      "buyer": "Universitätsklinikum Essen (AöR)",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48100000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/854392-2026"
-    },
-    {
       "id": "854729-2026",
       "title": "Germany – Software package and information systems – Interessensbekundungsverfahren für die Beschaffung eines standardisierten Notrufabfrageprotokolls",
       "buyer": "Kreis Steinfurt",
@@ -9776,69 +9792,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/854729-2026"
-    },
-    {
-      "id": "855501-2026",
-      "title": "Germany – Software package and information systems – Beschaffung VMware-Lizenzen",
-      "buyer": "Märkische Gesundheitsholding GmbH & CO. KG - Vergabestelle im Zentraleinkauf",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-10",
-      "deadlines": [
-        {
-          "date": "2026-12-10",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/855501-2026"
-    },
-    {
-      "id": "855900-2026",
-      "title": "Germany – Educational software package – Ausstattung OSZ Eisenhüttenstadt, Lieferung eines vernetzten Produktionssystem für eine länder-übergreifende Ausbildung im Bereich Industrie 4.0",
-      "buyer": "Landkreis Oder-Spree, Der Landrat, Dez. II, Amt 40",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48190000"
-      ],
-      "value": "235891.06",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/855900-2026"
-    },
-    {
-      "id": "856400-2026",
-      "title": "Germany – Software package and information systems – PiT - integriertes IT-Projekt- und Portfoliomanagement",
-      "buyer": "Deutsche Bahn AG Konzernleitung (Bukr 10)",
-      "buyer_country": "DEU",
-      "published": "2026-12-09",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-02-08",
-      "deadlines": [
-        {
-          "date": "2027-02-08",
-          "kind": "participation",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/856400-2026"
     },
     {
       "id": "855442-2026",
@@ -9868,30 +9821,67 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/855442-2026"
     },
     {
-      "id": "854164-2026",
-      "title": "Germany – Software implementation services – Neue Gebäudeleittechnik (Managementsystem der Gebäudeautomation) einschließlich Migration und Softwarepflege – Klinikum Garmisch-Partenkirchen",
-      "buyer": "Klinikum Garmisch-Partenkirchen GmbH",
+      "id": "854392-2026",
+      "title": "Germany – Industry specific software package – SAP Rise & Successfactors",
+      "buyer": "Universitätsklinikum Essen (AöR)",
+      "buyer_country": "DEU",
+      "published": "2026-12-09",
+      "notice_type": "veat",
+      "stage": "other",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48100000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/854392-2026"
+    },
+    {
+      "id": "855501-2026",
+      "title": "Germany – Software package and information systems – Beschaffung VMware-Lizenzen",
+      "buyer": "Märkische Gesundheitsholding GmbH & CO. KG - Vergabestelle im Zentraleinkauf",
       "buyer_country": "DEU",
       "published": "2026-12-09",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-11",
+      "deadline": "2026-12-10",
       "deadlines": [
         {
-          "date": "2027-01-11",
+          "date": "2026-12-10",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/855501-2026"
+    },
+    {
+      "id": "856400-2026",
+      "title": "Germany – Software package and information systems – PiT - integriertes IT-Projekt- und Portfoliomanagement",
+      "buyer": "Deutsche Bahn AG Konzernleitung (Bukr 10)",
+      "buyer_country": "DEU",
+      "published": "2026-12-09",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-02-08",
+      "deadlines": [
+        {
+          "date": "2027-02-08",
           "kind": "participation",
           "lot": ""
         }
       ],
       "cpv": [
-        "72263000",
-        "48921000",
-        "72265000",
-        "72267000"
+        "48000000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/854164-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/856400-2026"
     },
     {
       "id": "857092-2026",
@@ -9911,43 +9901,46 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/857092-2026"
     },
     {
-      "id": "851135-2026",
-      "title": "Germany – Software package and information systems – Nextcloudlizenzen",
-      "buyer": "Universität Münster",
+      "id": "855900-2026",
+      "title": "Germany – Educational software package – Ausstattung OSZ Eisenhüttenstadt, Lieferung eines vernetzten Produktionssystem für eine länder-übergreifende Ausbildung im Bereich Industrie 4.0",
+      "buyer": "Landkreis Oder-Spree, Der Landrat, Dez. II, Amt 40",
       "buyer_country": "DEU",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "notice_type": "can-standard",
       "stage": "result",
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
+        "48190000"
       ],
-      "value": "",
+      "value": "235891.06",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/851135-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/855900-2026"
     },
     {
-      "id": "851765-2026",
-      "title": "Germany – Software package and information systems – EU-weite Ausschreibung einer Software-Lösung für Security Awareness und Phishing-Simulation",
-      "buyer": "ITEBO GmbH",
+      "id": "856894-2026",
+      "title": "Germany – Mechanical engineering installation works – Bf. Berlin Zoologischer Garten Garten - VE 223: Gebäudeautomation Bauabschnitte BA 1 und BA 2",
+      "buyer": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
       "buyer_country": "DEU",
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "notice_type": "can-standard",
       "stage": "result",
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48000000"
+        "45351000",
+        "45317000",
+        "45331000",
+        "48921000"
       ],
-      "value": "3400000",
+      "value": "0",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/851765-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/856894-2026"
     },
     {
-      "id": "850786-2026",
-      "title": "Germany – Electrical fitting work – VG Maifeld - Energetische Sanierung Grundschule Ochtendung: Gebäudeautomation",
-      "buyer": "Verbandsgemeinde Maifeld",
+      "id": "853305-2026",
+      "title": "Germany – Information systems and servers – GPU-Server für KI-Inferenz, Netzwerkspeichersystem und Web-Server",
+      "buyer": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
       "buyer_country": "DEU",
       "published": "2026-12-08",
       "notice_type": "can-standard",
@@ -9955,13 +9948,12 @@
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "45311200",
-        "48921000",
-        "45311000"
+        "48800000",
+        "48821000"
       ],
-      "value": "256765.96",
+      "value": "135315",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/850786-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/853305-2026"
     },
     {
       "id": "851571-2026",
@@ -9996,6 +9988,59 @@
       "value": "618415.7",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/851718-2026"
+    },
+    {
+      "id": "851765-2026",
+      "title": "Germany – Software package and information systems – EU-weite Ausschreibung einer Software-Lösung für Security Awareness und Phishing-Simulation",
+      "buyer": "ITEBO GmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-08",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "3400000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/851765-2026"
+    },
+    {
+      "id": "851135-2026",
+      "title": "Germany – Software package and information systems – Nextcloudlizenzen",
+      "buyer": "Universität Münster",
+      "buyer_country": "DEU",
+      "published": "2026-12-08",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/851135-2026"
+    },
+    {
+      "id": "850786-2026",
+      "title": "Germany – Electrical fitting work – VG Maifeld - Energetische Sanierung Grundschule Ochtendung: Gebäudeautomation",
+      "buyer": "Verbandsgemeinde Maifeld",
+      "buyer_country": "DEU",
+      "published": "2026-12-08",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "45311200",
+        "48921000",
+        "45311000"
+      ],
+      "value": "256765.96",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/850786-2026"
     },
     {
       "id": "852029-2026",
@@ -10055,24 +10100,6 @@
       "value": "",
       "currency": "",
       "url": "https://ted.europa.eu/en/notice/-/detail/852581-2026"
-    },
-    {
-      "id": "853305-2026",
-      "title": "Germany – Information systems and servers – GPU-Server für KI-Inferenz, Netzwerkspeichersystem und Web-Server",
-      "buyer": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
-      "buyer_country": "DEU",
-      "published": "2026-12-08",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48800000",
-        "48821000"
-      ],
-      "value": "135315",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/853305-2026"
     },
     {
       "id": "853627-2026",
@@ -10281,22 +10308,48 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/851955-2026"
     },
     {
-      "id": "853071-2026",
-      "title": "Germany – Clinical information system – Beschaffung und Einführung eines Krankenhausinformationssystems (KIS) für das Niedersächsische Staatsbad Pyrmont",
-      "buyer": "Niedersächsisches Staatsbad Pyrmont Betriebsgesellschaft mbH",
+      "id": "850776-2026",
+      "title": "Germany – Database systems – Migration des Klinikinformationssystems CGM MEDICO von Ingres auf Oracle Enterprise Edition mit RAC einschließlich Hardware, Storage, Migrations-, Wartungs- und Supportleistungen",
+      "buyer": "Universitätsklinikum Magdeburg A.ö.R.",
       "buyer_country": "DEU",
       "published": "2026-12-08",
-      "notice_type": "can-standard",
-      "stage": "result",
+      "notice_type": "veat",
+      "stage": "other",
       "deadline": "",
       "deadlines": [],
       "cpv": [
-        "48814400",
-        "48814000"
+        "48610000"
+      ],
+      "value": "1",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/850776-2026"
+    },
+    {
+      "id": "852674-2026",
+      "title": "Germany – Photocopying and offset printing equipment – Miete und Service von Multifunktionsgeräten für die Stadt Eschborn",
+      "buyer": "Magistrat der Stadt Eschborn",
+      "buyer_country": "DEU",
+      "published": "2026-12-08",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-14",
+      "deadlines": [
+        {
+          "date": "2027-01-14",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "30120000",
+        "30121100",
+        "30232110",
+        "50313000",
+        "48000000"
       ],
       "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/853071-2026"
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/852674-2026"
     },
     {
       "id": "851965-2026",
@@ -10350,47 +10403,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/852423-2026"
     },
     {
-      "id": "852926-2026",
-      "title": "Germany – Software package and information systems – Ausstattung Innung Elektrotechnik Münster AS2",
-      "buyer": "Innung für Elektrotechnik Münster",
-      "buyer_country": "DEU",
-      "published": "2026-12-08",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2027-01-10",
-      "deadlines": [
-        {
-          "date": "2027-01-10",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000",
-        "48200000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/852926-2026"
-    },
-    {
-      "id": "850776-2026",
-      "title": "Germany – Database systems – Migration des Klinikinformationssystems CGM MEDICO von Ingres auf Oracle Enterprise Edition mit RAC einschließlich Hardware, Storage, Migrations-, Wartungs- und Supportleistungen",
-      "buyer": "Universitätsklinikum Magdeburg A.ö.R.",
-      "buyer_country": "DEU",
-      "published": "2026-12-08",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48610000"
-      ],
-      "value": "1",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/850776-2026"
-    },
-    {
       "id": "852452-2026",
       "title": "Germany – Software package and information systems – Commvault Lizenzen",
       "buyer": "Universitätsklinikum Münster",
@@ -10432,31 +10444,46 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/852476-2026"
     },
     {
-      "id": "852674-2026",
-      "title": "Germany – Photocopying and offset printing equipment – Miete und Service von Multifunktionsgeräten für die Stadt Eschborn",
-      "buyer": "Magistrat der Stadt Eschborn",
+      "id": "853071-2026",
+      "title": "Germany – Clinical information system – Beschaffung und Einführung eines Krankenhausinformationssystems (KIS) für das Niedersächsische Staatsbad Pyrmont",
+      "buyer": "Niedersächsisches Staatsbad Pyrmont Betriebsgesellschaft mbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-08",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48814400",
+        "48814000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/853071-2026"
+    },
+    {
+      "id": "852926-2026",
+      "title": "Germany – Software package and information systems – Ausstattung Innung Elektrotechnik Münster AS2",
+      "buyer": "Innung für Elektrotechnik Münster",
       "buyer_country": "DEU",
       "published": "2026-12-08",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-14",
+      "deadline": "2027-01-10",
       "deadlines": [
         {
-          "date": "2027-01-14",
+          "date": "2027-01-10",
           "kind": "tender",
           "lot": ""
         }
       ],
       "cpv": [
-        "30120000",
-        "30121100",
-        "30232110",
-        "50313000",
-        "48000000"
+        "48000000",
+        "48200000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/852674-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/852926-2026"
     },
     {
       "id": "852194-2026",
@@ -10691,51 +10718,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/848627-2026"
     },
     {
-      "id": "847202-2026",
-      "title": "Germany – Industrial control software package – Einführung und Betrieb eines Content Management System inkl. Hintergrundsystem für Fahrgastinformations-Anzeiger (FGA), inklusive Servicevertrag über 10 Jahre",
-      "buyer": "Kölner Verkehrs-Betriebe AG",
-      "buyer_country": "DEU",
-      "published": "2026-12-07",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-14",
-      "deadlines": [
-        {
-          "date": "2026-12-14",
-          "kind": "participation",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48150000",
-        "48100000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/847202-2026"
-    },
-    {
-      "id": "847920-2026",
-      "title": "Germany – Printers and plotters – Beschaffung eines digitalen Outputdrucksystems",
-      "buyer": "Ministerium des Innern des Landes NRW",
-      "buyer_country": "DEU",
-      "published": "2026-12-07",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "30232100",
-        "22000000",
-        "30000000",
-        "42962000",
-        "48970000"
-      ],
-      "value": "",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/847920-2026"
-    },
-    {
       "id": "850172-2026",
       "title": "Germany – Medical software package – Patientendaten - und Anästhesie-Informations-Management-System",
       "buyer": "Caritas-Klinik Dominikus Berlin-Reinickendorf gGmbH",
@@ -10779,86 +10761,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/850381-2026"
     },
     {
-      "id": "847849-2026",
-      "title": "Germany – Servers – Rack-Server inkl. Service",
-      "buyer": "Universität der Bundeswehr München",
-      "buyer_country": "DEU",
-      "published": "2026-12-07",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48820000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/847849-2026"
-    },
-    {
-      "id": "849050-2026",
-      "title": "Germany – Software package and information systems – Überlassung von Microsoft-Lizenzen an den Forschungsverbund Berlin e.V. über den BMI-Rahmenvertrag sowie damit verbundene Dienstleistungen",
-      "buyer": "Forschungsverbund Berlin e.V.",
-      "buyer_country": "DEU",
-      "published": "2026-12-07",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-09",
-      "deadlines": [
-        {
-          "date": "2026-12-09",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/849050-2026"
-    },
-    {
-      "id": "848423-2026",
-      "title": "Germany – Industry specific software package – Newsproviderleistungen für Gas, Strom und LNG",
-      "buyer": "Bundesnetzagentur",
-      "buyer_country": "DEU",
-      "published": "2026-12-07",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48100000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/848423-2026"
-    },
-    {
-      "id": "849032-2026",
-      "title": "Italy, Germany, France – Software package and information systems – Acquisizione di sottoscrizioni, servizi e funzionalità aggiuntive per soluzioni basate sulla suite software ELK",
-      "buyer": "Banca d'Italia",
-      "buyer_country": "ITA",
-      "published": "2026-12-07",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-15",
-      "deadlines": [
-        {
-          "date": "2026-12-15",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "48000000"
-      ],
-      "value": "11849960",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/849032-2026"
-    },
-    {
       "id": "846839-2026",
       "title": "Germany – Servers – Hardware-Erneuerung Fernwartungsplattorm,",
       "buyer": "DB Energie GmbH (Bukr 31)",
@@ -10885,6 +10787,52 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/846839-2026"
     },
     {
+      "id": "849032-2026",
+      "title": "Italy, Germany, France – Software package and information systems – Acquisizione di sottoscrizioni, servizi e funzionalità aggiuntive per soluzioni basate sulla suite software ELK",
+      "buyer": "Banca d'Italia",
+      "buyer_country": "ITA",
+      "published": "2026-12-07",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2026-12-15",
+      "deadlines": [
+        {
+          "date": "2026-12-15",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "11849960",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/849032-2026"
+    },
+    {
+      "id": "849050-2026",
+      "title": "Germany – Software package and information systems – Überlassung von Microsoft-Lizenzen an den Forschungsverbund Berlin e.V. über den BMI-Rahmenvertrag sowie damit verbundene Dienstleistungen",
+      "buyer": "Forschungsverbund Berlin e.V.",
+      "buyer_country": "DEU",
+      "published": "2026-12-07",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2026-12-09",
+      "deadlines": [
+        {
+          "date": "2026-12-09",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/849050-2026"
+    },
+    {
       "id": "849522-2026",
       "title": "Germany – Industry specific software package – Beschaffung Linearbeschleuniger Strahlentherapie (Standort Gießen)",
       "buyer": "Universitätsklinikum Gießen und Marburg GmbH - Standort Gießen",
@@ -10901,6 +10849,85 @@
       "value": "0.01",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/849522-2026"
+    },
+    {
+      "id": "847920-2026",
+      "title": "Germany – Printers and plotters – Beschaffung eines digitalen Outputdrucksystems",
+      "buyer": "Ministerium des Innern des Landes NRW",
+      "buyer_country": "DEU",
+      "published": "2026-12-07",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "30232100",
+        "22000000",
+        "30000000",
+        "42962000",
+        "48970000"
+      ],
+      "value": "",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/847920-2026"
+    },
+    {
+      "id": "848423-2026",
+      "title": "Germany – Industry specific software package – Newsproviderleistungen für Gas, Strom und LNG",
+      "buyer": "Bundesnetzagentur",
+      "buyer_country": "DEU",
+      "published": "2026-12-07",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48100000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/848423-2026"
+    },
+    {
+      "id": "847849-2026",
+      "title": "Germany – Servers – Rack-Server inkl. Service",
+      "buyer": "Universität der Bundeswehr München",
+      "buyer_country": "DEU",
+      "published": "2026-12-07",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48820000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/847849-2026"
+    },
+    {
+      "id": "847202-2026",
+      "title": "Germany – Industrial control software package – Einführung und Betrieb eines Content Management System inkl. Hintergrundsystem für Fahrgastinformations-Anzeiger (FGA), inklusive Servicevertrag über 10 Jahre",
+      "buyer": "Kölner Verkehrs-Betriebe AG",
+      "buyer_country": "DEU",
+      "published": "2026-12-07",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2026-12-14",
+      "deadlines": [
+        {
+          "date": "2026-12-14",
+          "kind": "participation",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48150000",
+        "48100000"
+      ],
+      "value": "",
+      "currency": "",
+      "url": "https://ted.europa.eu/en/notice/-/detail/847202-2026"
     },
     {
       "id": "848105-2026",
@@ -10952,59 +10979,29 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/845965-2026"
     },
     {
-      "id": "842933-2026",
-      "title": "Germany – Communication software package – Beschaffung, Implementierung und Betrieb eines sprachgestützten Chat-Avatars einschließlich einer KI-gestützten Chatbot-Lösung",
-      "buyer": "Landeshauptstadt Wiesbaden - Der Magistrat",
+      "id": "846093-2026",
+      "title": "Germany – Super computer – Hochleistungsrechner (HPC)",
+      "buyer": "Universität Rostock",
       "buyer_country": "DEU",
       "published": "2026-12-04",
-      "notice_type": "can-standard",
-      "stage": "result",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48510000",
-        "48517000",
-        "48520000"
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-19",
+      "deadlines": [
+        {
+          "date": "2027-01-19",
+          "kind": "tender",
+          "lot": ""
+        }
       ],
-      "value": "0.01",
-      "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/842933-2026"
-    },
-    {
-      "id": "843007-2026",
-      "title": "Germany – Software package and information systems – ORBIS Modul Cardiology (Dedalus)",
-      "buyer": "Universitätsklinikum Augsburg",
-      "buyer_country": "DEU",
-      "published": "2026-12-04",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
       "cpv": [
-        "48000000",
-        "48814000"
+        "30211100",
+        "30233100",
+        "48820000"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/843007-2026"
-    },
-    {
-      "id": "843310-2026",
-      "title": "Germany – Database software package – Verlängerung der Nutzung juris Informationsdienste",
-      "buyer": "Bayerisches Landesamt für Steuern",
-      "buyer_country": "DEU",
-      "published": "2026-12-04",
-      "notice_type": "veat",
-      "stage": "other",
-      "deadline": "",
-      "deadlines": [],
-      "cpv": [
-        "48611000",
-        "48610000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/843310-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/846093-2026"
     },
     {
       "id": "843450-2026",
@@ -11043,56 +11040,89 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/843319-2026"
     },
     {
-      "id": "846739-2026",
-      "title": "Germany – Software package and information systems – ITDZ Berlin: OV RV Datenschleuse",
-      "buyer": "IT-Dienstleistungszentrum Berlin (AöR)",
+      "id": "842933-2026",
+      "title": "Germany – Communication software package – Beschaffung, Implementierung und Betrieb eines sprachgestützten Chat-Avatars einschließlich einer KI-gestützten Chatbot-Lösung",
+      "buyer": "Landeshauptstadt Wiesbaden - Der Magistrat",
       "buyer_country": "DEU",
       "published": "2026-12-04",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-12-21",
-      "deadlines": [
-        {
-          "date": "2026-12-21",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
       "cpv": [
-        "48000000",
-        "48732000",
-        "72318000"
+        "48510000",
+        "48517000",
+        "48520000"
       ],
-      "value": "723800",
+      "value": "0.01",
       "currency": "EUR",
-      "url": "https://ted.europa.eu/en/notice/-/detail/846739-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/842933-2026"
     },
     {
-      "id": "846433-2026",
-      "title": "Germany – X-ray devices – Lieferung von Röntgen-Arbeitsplätzen, CT und MRT, einschl. Post Processing Software | CVK | DHZC",
-      "buyer": "Charité - Universitätsmedizin Berlin",
+      "id": "844538-2026",
+      "title": "Germany – Point of sale (POS) software package – EU-Vergabe Kassensystem S-Bahn Hamburg GmbH",
+      "buyer": "S-Bahn Hamburg GmbH (Bukr 24)",
       "buyer_country": "DEU",
       "published": "2026-12-04",
       "notice_type": "cn-standard",
       "stage": "competition",
-      "deadline": "2027-01-07",
+      "deadline": "2027-01-08",
       "deadlines": [
         {
-          "date": "2027-01-07",
+          "date": "2027-01-08",
           "kind": "participation",
           "lot": ""
         }
       ],
       "cpv": [
-        "33111000",
-        "33115100",
-        "33113000",
-        "33113100",
-        "48000000"
+        "48110000",
+        "30210000",
+        "72212110"
       ],
       "value": "",
       "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/846433-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/844538-2026"
+    },
+    {
+      "id": "844577-2026",
+      "title": "Germany – Computer servers – Erneuerung Virtualisierungsumgebung",
+      "buyer": "Gemeinschaftsklinikum Mittelrhein gGmbH",
+      "buyer_country": "DEU",
+      "published": "2026-12-04",
+      "notice_type": "can-standard",
+      "stage": "result",
+      "deadline": "",
+      "deadlines": [],
+      "cpv": [
+        "48822000",
+        "48211000"
+      ],
+      "value": "1082101",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844577-2026"
+    },
+    {
+      "id": "845125-2026",
+      "title": "Germany – Software package and information systems – Rubrik Lizenzen",
+      "buyer": "Universitätsklinikum des Saarlandes",
+      "buyer_country": "DEU",
+      "published": "2026-12-04",
+      "notice_type": "cn-standard",
+      "stage": "competition",
+      "deadline": "2027-01-08",
+      "deadlines": [
+        {
+          "date": "2027-01-08",
+          "kind": "tender",
+          "lot": ""
+        }
+      ],
+      "cpv": [
+        "48000000"
+      ],
+      "value": "821000",
+      "currency": "EUR",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845125-2026"
     },
     {
       "id": "790188-2026",
@@ -11156,32 +11186,6 @@
       "value": "6500000",
       "currency": "EUR",
       "url": "https://ted.europa.eu/en/notice/-/detail/745428-2026"
-    },
-    {
-      "id": "731212-2026",
-      "title": "Germany – Education and training services – Development of Training Courses for the European Raw Materials Sector",
-      "buyer": "EIT RawMaterials GmbH",
-      "buyer_country": "DEU",
-      "published": "2026-10-22",
-      "notice_type": "cn-standard",
-      "stage": "competition",
-      "deadline": "2026-11-06",
-      "deadlines": [
-        {
-          "date": "2026-11-06",
-          "kind": "tender",
-          "lot": ""
-        }
-      ],
-      "cpv": [
-        "80000000",
-        "80521000",
-        "80522000",
-        "80420000"
-      ],
-      "value": "",
-      "currency": "",
-      "url": "https://ted.europa.eu/en/notice/-/detail/731212-2026"
     }
   ]
 }
