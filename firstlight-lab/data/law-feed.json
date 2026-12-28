@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-27T22:13:36Z",
+  "generated_at": "2026-12-28T16:31:11Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 483,
-      "checked_at": "2026-12-27T22:13:36Z"
+      "checked_at": "2026-12-28T16:31:11Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-27T22:13:36Z"
+      "checked_at": "2026-12-28T16:31:11Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-27T22:13:36Z"
+      "checked_at": "2026-12-28T16:31:11Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-27T22:13:36Z"
+      "checked_at": "2026-12-28T16:31:11Z"
     }
   },
   "cases": [
@@ -135,6 +135,132 @@
         "verified": true,
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/422",
         "citation": "BGBl. 2026 I Nr. 422 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "329472",
+      "title": "Gesetz zur Weiterentwicklung der Digitalisierung in der Migrationsverwaltung (Migrationsverwaltungsdigitalisierungsweiterentwicklungsgesetz - MDWG)",
+      "type": "official_legislative_procedure",
+      "gesta": "B028",
+      "status_raw": "Verkündet",
+      "stage": "promulgated",
+      "source_updated_at": "2026-12-28T11:33:13+01:00",
+      "source_date": "2026-07-10",
+      "source_url": "https://dip.bundestag.de/vorgang/329472",
+      "positions": [
+        {
+          "date": "2025-12-19",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "683384"
+        },
+        {
+          "date": "2026-01-16",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "684832"
+        },
+        {
+          "date": "2026-01-30",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "685644"
+        },
+        {
+          "date": "2026-01-30",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "685684"
+        },
+        {
+          "date": "2026-02-11",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "686231"
+        },
+        {
+          "date": "2026-02-26",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "687162"
+        },
+        {
+          "date": "2026-03-04",
+          "house": "Bundestag",
+          "event": "Änderung der Ausschussüberweisung",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "687802"
+        },
+        {
+          "date": "2026-07-08",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696315"
+        },
+        {
+          "date": "2026-07-08",
+          "house": "Bundestag",
+          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696395"
+        },
+        {
+          "date": "2026-07-09",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696981"
+        },
+        {
+          "date": "2026-07-09",
+          "house": "Bundestag",
+          "event": "3. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696982"
+        },
+        {
+          "date": "2026-07-10",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696455"
+        },
+        {
+          "date": "2026-07-10",
+          "house": "Bundesrat",
+          "event": "2. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696641"
+        },
+        {
+          "date": "2026-07-10",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/329472",
+          "position_id": "696725"
+        }
+      ],
+      "promulgation": {
+        "verified": true,
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/222",
+        "citation": "BGBl. 2026 I Nr. 222 vom 28.07.2026",
         "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
@@ -1182,44 +1308,18 @@
         "verified": false,
         "reason": "No independently validated outcome series attached"
       }
-    },
-    {
-      "id": "343167",
-      "title": "Gesetz zur Anpassung von Transparenz-, Veröffentlichungs- und Informationspflichten zum angemessenen Schutz kritischer Infrastrukturen",
-      "type": "official_legislative_procedure",
-      "gesta": "B065",
-      "status_raw": "Dem Bundesrat zugeleitet - Noch nicht beraten",
-      "stage": "status_unspecified",
-      "source_updated_at": "2026-12-21T15:41:28+01:00",
-      "source_date": "2026-12-18",
-      "source_url": "https://dip.bundestag.de/vorgang/343167",
-      "positions": [
-        {
-          "date": "2026-12-18",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/343167",
-          "position_id": "706944"
-        }
-      ],
-      "promulgation": {
-        "verified": false,
-        "url": null,
-        "citation": null,
-        "source": null
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
     }
   ],
   "gazette_related": [
+    {
+      "title": "Gesetz zur Änderung des Wärmeplanungsgesetzes",
+      "date": "2026-12-28",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/427",
+      "citation": "BGBl. 2026 I Nr. 427 vom 28.12.2026",
+      "gesta": "E037",
+      "kind": "Gesetz",
+      "subject": "Energieversorgung"
+    },
     {
       "title": "Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor",
       "date": "2026-12-23",
@@ -1525,15 +1625,6 @@
       "gesta": "Q006",
       "kind": "Gesetz",
       "subject": "EWG-Durchführung; Strafgesetzbuch und zugehörige Gesetze; Sozialgesetzbuch; Aufsichtsrechtliche Vorschriften"
-    },
-    {
-      "title": "Gesetz zur Weiterentwicklung der Digitalisierung in der Migrationsverwaltung",
-      "date": "2026-07-28",
-      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/222",
-      "citation": "BGBl. 2026 I Nr. 222 vom 28.07.2026",
-      "gesta": "B028",
-      "kind": "Gesetz",
-      "subject": "Ausländerrecht; Sozialhilfe und Wohlfahrtswesen; Pass-, Ausweis- und Meldewesen"
     }
   ],
   "consultations": {
