@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-29T01:50:54Z",
+  "generated_at": "2026-12-29T14:58:03Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 483,
-      "checked_at": "2026-12-29T01:50:54Z"
+      "checked_at": "2026-12-29T14:58:03Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-29T01:50:54Z"
+      "checked_at": "2026-12-29T14:58:03Z"
     },
     "gii": {
       "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
       "count": 0,
-      "checked_at": "2026-12-29T01:50:54Z"
+      "checked_at": "2026-12-29T14:58:03Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-29T01:50:54Z"
+      "checked_at": "2026-12-29T14:58:03Z"
     }
   },
   "cases": [
@@ -1312,6 +1312,33 @@
   ],
   "gazette_related": [
     {
+      "title": "Erste Anordnung zur Änderung der Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/435",
+      "citation": "BGBl. 2026 I Nr. 435 vom 29.12.2026",
+      "gesta": "",
+      "kind": "Sonstiges",
+      "subject": "Beamte"
+    },
+    {
+      "title": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+      "citation": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+      "gesta": "F015",
+      "kind": "Gesetz",
+      "subject": "Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Ackerbau und Pflanzenbau; Organisation des Gesundheitswesens; Lebens- und Genussmittel, Bedarfsgegenstände; Tierseuchenbekämpfung; Organisation und Aufbau; Apotheken- und Arzneimittelwesen, Gifte; Sozialgesetzbuch; Schädlingsbekämpfung und Pflanzenschutz"
+    },
+    {
+      "title": "Gesetz für mehr Gerechtigkeit durch die Stärkung der Zollverwaltung und die Bekämpfung der Finanzkriminalität",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/432",
+      "citation": "BGBl. 2026 I Nr. 432 vom 29.12.2026",
+      "gesta": "D053",
+      "kind": "Gesetz",
+      "subject": "Finanzverwaltung; Umweltschutz; Geldwäsche; Verfassung und Verfahren der Finanzgerichte; Kostenrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Durchführung völkerrechtlicher und zwischenstaatlicher Vereinbarungen; Verwaltung und allgemeine Ordnung der Seeschifffahrt; Einzelne strafrechtliche Nebengesetze; Verbrauchsteuern und Monopole; Verfassungsschutz, Nachrichtendienst; Zollverwaltung; Forstwirtschaft; Versicherungsaufsichtsrecht; Waffen; Allgemeines Steuerrecht; Freiwillige Gerichtsbarkeit; Ausländerrecht; Datenschutz; Arbeitsschutz; Verwaltung der Bundeswasserstraßen; Besoldung, Reise- und Umzugskosten, Unterhaltszuschuss; Apotheken- und Arzneimittelwesen, Gifte; Energieversorgung; Tarifvertrag und Mindestarbeitsbedingungen; Luftverkehr; Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG; Allgemeine Kulturpflege, Kulturschutz und Archivwesen; Güterbeförderung; Gewerbeordnung; Außenwirtschaft im Allgemeinen; Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Naturschutz; Vertriebene, Flüchtlinge; Verwaltungsverfahren und -zwangsverfahren; Beamte; Allgemeines Straßenverkehrsrecht; Einzelne staats- und verfassungsrechtliche Rechtsvorschriften zum Grundgesetz; Arbeitsförderung; Lebens- und Genussmittel, Bedarfsgegenstände; Zölle; Kernenergie; Verwaltung und allgemeine Ordnung der Binnenschifffahrt; Zulassung zum Straßenverkehr; Strafverfahren, Strafvollzug, Bundeszentralregister; Öffentliche Informationstechnik; Recht der Ordnungswidrigkeiten; Pass-, Ausweis- und Meldewesen; Aufsichtsrechtliche Vorschriften; Bundeskriminalpolizei"
+    },
+    {
       "title": "Gesetz zur Änderung des Wärmeplanungsgesetzes",
       "date": "2026-12-28",
       "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/427",
@@ -1598,33 +1625,6 @@
       "gesta": "",
       "kind": "Verordnung",
       "subject": "Gewerbeordnung; Genehmigungsbedürftige Gewerbe"
-    },
-    {
-      "title": "Gesetz zur Änderung des Gebäudeenergiegesetzes, zur Änderung des Gebäude-Elektromobilitätsinfrastruktur-Gesetzes und zur Änderung weiterer Vorschriften im Wärmebereich",
-      "date": "2026-07-28",
-      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/226",
-      "citation": "BGBl. 2026 I Nr. 226 vom 28.07.2026",
-      "gesta": "E035",
-      "kind": "Gesetz",
-      "subject": "Energieversorgung; Bürgerliches Gesetzbuch, Einführungsgesetz und zugehörige Gesetze; Umweltschutz; Wohnungsbauwesen; Bauwesen; Berufliche Bildung; Öffentliche Informationstechnik; Elektrizität und Gas; Schornsteinfeger"
-    },
-    {
-      "title": "Infrastruktur-Zukunftsgesetz",
-      "date": "2026-07-28",
-      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/224",
-      "citation": "BGBl. 2026 I Nr. 224 vom 28.07.2026",
-      "gesta": "J016",
-      "kind": "Gesetz",
-      "subject": "Bundesfernstraßen; Luftverkehr; Umweltschutz; Allgemeines Straßenbaurecht; Allgemeines Eisenbahnrecht; Ausbau und Neubau der Bundeswasserstraßen; Wasserwirtschaft; Eisenbahnbaurecht und Eisenbahnbetriebsrecht; Naturschutz; Kernenergie; Finanzausgleich zwischen Bund und Ländern; Verwaltungsverfahren und -zwangsverfahren; Raumordnung; Personenbeförderung; Öffentliche Informationstechnik; Verwaltung der Bundeswasserstraßen; Ausbau der Bundesfernstraßen; Nicht bundeseigene Eisenbahnen"
-    },
-    {
-      "title": "Gesetz zur Durchführung der Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates vom 13. Juni 2024 zur Festlegung harmonisierter Vorschriften für künstliche Intelligenz und zur Änderung der Verordnungen (EG) Nr. 300/2008, (EU) Nr. 167/2013, (EU) Nr. 168/2013, (EU) 2018/858, (EU) 2018/1139 und (EU) 2019/2144 sowie der Richtlinien 2014/90/EU, (EU) 2016/797 und (EU) 2020/1828",
-      "date": "2026-07-28",
-      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/223",
-      "citation": "BGBl. 2026 I Nr. 223 vom 28.07.2026",
-      "gesta": "Q006",
-      "kind": "Gesetz",
-      "subject": "EWG-Durchführung; Strafgesetzbuch und zugehörige Gesetze; Sozialgesetzbuch; Aufsichtsrechtliche Vorschriften"
     }
   ],
   "consultations": {
