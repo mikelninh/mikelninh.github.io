@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-31T14:28:25Z",
+  "generated_at": "2026-12-31T23:32:54Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 483,
-      "checked_at": "2026-12-31T14:28:25Z"
+      "checked_at": "2026-12-31T23:32:54Z"
     },
     "gazette": {
-      "status": "unavailable",
+      "status": "ok",
       "url": "https://www.recht.bund.de/",
-      "count": 0,
-      "checked_at": "2026-12-31T14:28:25Z"
+      "count": 500,
+      "checked_at": "2026-12-31T23:32:54Z"
     },
     "gii": {
-      "status": "unavailable",
+      "status": "ok",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
-      "count": 0,
-      "checked_at": "2026-12-31T14:28:25Z"
+      "count": 281,
+      "checked_at": "2026-12-31T23:32:54Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-31T14:28:25Z"
+      "checked_at": "2026-12-31T23:32:54Z"
     }
   },
   "cases": [
@@ -133,9 +133,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/422",
+        "citation": "BGBl. 2026 I Nr. 422 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -336,9 +336,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/437",
+        "citation": "BGBl. 2026 I Nr. 437 vom 30.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -462,9 +462,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+        "citation": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -588,9 +588,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/222",
+        "citation": "BGBl. 2026 I Nr. 222 vom 28.07.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -728,9 +728,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/412",
+        "citation": "BGBl. 2026 I Nr. 412 vom 22.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -854,9 +854,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/421",
+        "citation": "BGBl. 2026 I Nr. 421 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -987,9 +987,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/425",
+        "citation": "BGBl. 2026 I Nr. 425 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -1141,9 +1141,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/426",
+        "citation": "BGBl. 2026 I Nr. 426 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -1267,9 +1267,9 @@
       ],
       "promulgation": {
         "verified": true,
-        "url": null,
-        "citation": null,
-        "source": "DIP structured record"
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/411",
+        "citation": "BGBl. 2026 I Nr. 411 vom 22.12.2026",
+        "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
         "verified": false,
@@ -1282,7 +1282,323 @@
       }
     }
   ],
-  "gazette_related": [],
+  "gazette_related": [
+    {
+      "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+      "date": "2026-12-31",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/439",
+      "citation": "BGBl. 2026 I Nr. 439 vom 31.12.2026",
+      "gesta": "E030",
+      "kind": "Gesetz",
+      "subject": "Bergbau; Elektrizität und Gas; Kartellrecht"
+    },
+    {
+      "title": "Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie",
+      "date": "2026-12-30",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/437",
+      "citation": "BGBl. 2026 I Nr. 437 vom 30.12.2026",
+      "gesta": "E040",
+      "kind": "Gesetz",
+      "subject": "Energieversorgung; Kartellrecht"
+    },
+    {
+      "title": "Gesetz zur Modernisierung des Städtebau- und Raumordnungsrechts",
+      "date": "2026-12-30",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/436",
+      "citation": "BGBl. 2026 I Nr. 436 vom 30.12.2026",
+      "gesta": "P006",
+      "kind": "Gesetz",
+      "subject": "Verfassung und Verfahren der Verwaltungsgerichte; Allgemeines Steuerrecht; Energieversorgung; Wasserwirtschaft; Umweltschutz; Naturschutz; Bauwesen; Nebengesetze zum Recht der Schuldverhältnisse; Raumordnung"
+    },
+    {
+      "title": "Erste Anordnung zur Änderung der Anordnung des Bundesministeriums für Digitales und Verkehr zur Übertragung von Zuständigkeiten in Angelegenheiten der Beihilfe auf die Postbeamtenkrankenkasse",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/435",
+      "citation": "BGBl. 2026 I Nr. 435 vom 29.12.2026",
+      "gesta": "",
+      "kind": "Sonstiges",
+      "subject": "Beamte"
+    },
+    {
+      "title": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+      "citation": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+      "gesta": "F015",
+      "kind": "Gesetz",
+      "subject": "Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Ackerbau und Pflanzenbau; Organisation des Gesundheitswesens; Lebens- und Genussmittel, Bedarfsgegenstände; Tierseuchenbekämpfung; Organisation und Aufbau; Apotheken- und Arzneimittelwesen, Gifte; Sozialgesetzbuch; Schädlingsbekämpfung und Pflanzenschutz"
+    },
+    {
+      "title": "Gesetz für mehr Gerechtigkeit durch die Stärkung der Zollverwaltung und die Bekämpfung der Finanzkriminalität",
+      "date": "2026-12-29",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/432",
+      "citation": "BGBl. 2026 I Nr. 432 vom 29.12.2026",
+      "gesta": "D053",
+      "kind": "Gesetz",
+      "subject": "Finanzverwaltung; Umweltschutz; Geldwäsche; Verfassung und Verfahren der Finanzgerichte; Kostenrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Durchführung völkerrechtlicher und zwischenstaatlicher Vereinbarungen; Verwaltung und allgemeine Ordnung der Seeschifffahrt; Einzelne strafrechtliche Nebengesetze; Verbrauchsteuern und Monopole; Verfassungsschutz, Nachrichtendienst; Zollverwaltung; Forstwirtschaft; Versicherungsaufsichtsrecht; Waffen; Allgemeines Steuerrecht; Freiwillige Gerichtsbarkeit; Ausländerrecht; Datenschutz; Arbeitsschutz; Verwaltung der Bundeswasserstraßen; Besoldung, Reise- und Umzugskosten, Unterhaltszuschuss; Apotheken- und Arzneimittelwesen, Gifte; Energieversorgung; Tarifvertrag und Mindestarbeitsbedingungen; Luftverkehr; Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG; Allgemeine Kulturpflege, Kulturschutz und Archivwesen; Güterbeförderung; Gewerbeordnung; Außenwirtschaft im Allgemeinen; Sonstige Marktordnungsvorschriften, EWG-Durchführungsbestimmungen; Naturschutz; Vertriebene, Flüchtlinge; Verwaltungsverfahren und -zwangsverfahren; Beamte; Allgemeines Straßenverkehrsrecht; Einzelne staats- und verfassungsrechtliche Rechtsvorschriften zum Grundgesetz; Arbeitsförderung; Lebens- und Genussmittel, Bedarfsgegenstände; Zölle; Kernenergie; Verwaltung und allgemeine Ordnung der Binnenschifffahrt; Zulassung zum Straßenverkehr; Strafverfahren, Strafvollzug, Bundeszentralregister; Öffentliche Informationstechnik; Recht der Ordnungswidrigkeiten; Pass-, Ausweis- und Meldewesen; Aufsichtsrechtliche Vorschriften; Bundeskriminalpolizei"
+    },
+    {
+      "title": "Gesetz zur Änderung des Wärmeplanungsgesetzes",
+      "date": "2026-12-28",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/427",
+      "citation": "BGBl. 2026 I Nr. 427 vom 28.12.2026",
+      "gesta": "E037",
+      "kind": "Gesetz",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Gesetz für einen planbaren, kosteneffizienten, netzverträglichen und marktorientierten Ausbau der erneuerbaren Energien im Stromsektor",
+      "date": "2026-12-23",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/426",
+      "citation": "BGBl. 2026 I Nr. 426 vom 23.12.2026",
+      "gesta": "E044",
+      "kind": "Gesetz",
+      "subject": "Energieversorgung; Elektrizität und Gas"
+    },
+    {
+      "title": "Gesetz zur Änderung des Energiewirtschaftsrechts zur Synchronisierung des Anlagenzubaus mit dem Netzausbau sowie zur Verbesserung des Netzanschlussverfahrens",
+      "date": "2026-12-23",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/425",
+      "citation": "BGBl. 2026 I Nr. 425 vom 23.12.2026",
+      "gesta": "E045",
+      "kind": "Gesetz",
+      "subject": "Energieversorgung; Elektrizität und Gas"
+    },
+    {
+      "title": "Gesetz zur Änderung des Tierschutzgesetzes und des Tierhaltungskennzeichnungsgesetzes",
+      "date": "2026-12-23",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/422",
+      "citation": "BGBl. 2026 I Nr. 422 vom 23.12.2026",
+      "gesta": "F013",
+      "kind": "Gesetz",
+      "subject": "Tierzucht und Tierhaltung; Tierschutz"
+    },
+    {
+      "title": "Gesetz zur Neuregelung des Rechts über entwaldungsfreie Produkte sowie zur Umsetzung von bestimmten Vorschriften der Richtlinie (EU) 2024/1203 über den strafrechtlichen Schutz der Umwelt",
+      "date": "2026-12-23",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/421",
+      "citation": "BGBl. 2026 I Nr. 421 vom 23.12.2026",
+      "gesta": "F016",
+      "kind": "Gesetz",
+      "subject": "Forstwirtschaft; Kartellrecht"
+    },
+    {
+      "title": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen, zur Bekämpfung von Steuerhinterziehung, zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze",
+      "date": "2026-12-22",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/412",
+      "citation": "BGBl. 2026 I Nr. 412 vom 22.12.2026",
+      "gesta": "D058",
+      "kind": "Gesetz",
+      "subject": "Allgemeines Steuerrecht; Besitz- und Verkehrsteuern, Vermögensabgaben; Bundesfernstraßen; Finanzverwaltung; Wohnungsbauwesen; Nebenvorschriften zum Handelsgesetzbuch; Zentrale öffentlich-rechtliche Kreditinstitute; Arbeitsvertragsrecht; Kartellrecht; Handelsgesetzbuch"
+    },
+    {
+      "title": "Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung",
+      "date": "2026-12-22",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/411",
+      "citation": "BGBl. 2026 I Nr. 411 vom 22.12.2026",
+      "gesta": "G017",
+      "kind": "Gesetz",
+      "subject": "Betriebsverfassung und Mitbestimmung; Arbeitsförderung; Arbeitsschutz; Arbeitsvertragsrecht; Sozialgesetzbuch"
+    },
+    {
+      "title": "Zweite Verordnung zur Änderung der Biomasseverordnung",
+      "date": "2026-12-22",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/403a",
+      "citation": "BGBl. 2026 I Nr. 403a vom 22.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Verordnung zur Umsetzung von Regelungen der Durchführungsverordnung (EU) 2022/996 hinsichtlich der Akkreditierung von Zertifizierungsstellen für den Bereich erneuerbarer Kraftstoffe nicht biogenen Ursprungs",
+      "date": "2026-12-22",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/401",
+      "citation": "BGBl. 2026 I Nr. 401 vom 22.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Vierte Verordnung zur Änderung der Pkw-Energieverbrauchskennzeichnungsverordnung",
+      "date": "2026-12-21",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/390a",
+      "citation": "BGBl. 2026 I Nr. 390a vom 21.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Verordnung zum Schutz der Umwelt in der Seeschifffahrt",
+      "date": "2026-12-21",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/390",
+      "citation": "BGBl. 2026 I Nr. 390 vom 21.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Umweltschutz; Schiffssicherheit; Verwaltungsgebühren"
+    },
+    {
+      "title": "Gesetz zur Durchführung der unionsrechtlichen Vorschriften über die Europäische Brieftasche für die Digitale Identität sowie zur Änderung anderer Rechtsvorschriften",
+      "date": "2026-12-11",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/372",
+      "citation": "BGBl. 2026 I Nr. 372 vom 11.12.2026",
+      "gesta": "Q007",
+      "kind": "Gesetz",
+      "subject": "Allgemeines Fernmelderecht; Öffentliche Informationstechnik; Datenschutz; Personenstandswesen; Pass-, Ausweis- und Meldewesen; Statistik; Verwaltungsgebühren; Geldwäsche"
+    },
+    {
+      "title": "Verordnung zur Umsetzung der Richtlinie (EU) 2023/2413 im Bereich der nachhaltigen Herstellung von Biomasse zur Stromerzeugung und von Biokraftstoffen",
+      "date": "2026-12-10",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/370",
+      "citation": "BGBl. 2026 I Nr. 370 vom 10.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Elfte Verordnung zur Änderung der Elektro- und Elektronikgerätegesetz-Batterierecht-Durchführungsgesetz-Gebührenverordnung",
+      "date": "2026-12-07",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/366",
+      "citation": "BGBl. 2026 I Nr. 366 vom 07.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Erste Verordnung zur Änderung der Einwegkunststofffondsverordnung",
+      "date": "2026-12-02",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/363",
+      "citation": "BGBl. 2026 I Nr. 363 vom 02.12.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
+      "date": "2026-12-02",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/362",
+      "citation": "BGBl. 2026 I Nr. 362 vom 02.12.2026",
+      "gesta": "E048",
+      "kind": "Gesetz",
+      "subject": "Elektrizität und Gas"
+    },
+    {
+      "title": "Drittes Gesetz zur Änderung des Brennstoffemissionshandelsgesetzes",
+      "date": "2026-12-02",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/359",
+      "citation": "BGBl. 2026 I Nr. 359 vom 02.12.2026",
+      "gesta": "N017",
+      "kind": "Gesetz",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Gesetz zur Durchführung der Verordnung (EU) 2024/2847 über horizontale Cybersicherheitsanforderungen für Produkte mit digitalen Elementen (Cyberresilienz-Verordnung)",
+      "date": "2026-11-25",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/355",
+      "citation": "BGBl. 2026 I Nr. 355 vom 25.11.2026",
+      "gesta": "B046",
+      "kind": "Gesetz",
+      "subject": "Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG; Öffentliche Informationstechnik; Elektrizität und Gas"
+    },
+    {
+      "title": "Verordnung zur Umsetzung der Richtlinie (EU) 2024/1785 zur Änderung der Richtlinie 2010/75/EU über Industrieemissionen und zur Änderung der Anzeige- und Erlaubnisverordnung",
+      "date": "2026-11-24",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/352",
+      "citation": "BGBl. 2026 I Nr. 352 vom 24.11.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Wasserwirtschaft; Umweltschutz"
+    },
+    {
+      "title": "Gesetz zur Modernisierung des Bundespolizeigesetzes",
+      "date": "2026-10-27",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/318",
+      "citation": "BGBl. 2026 I Nr. 318 vom 27.10.2026",
+      "gesta": "B021",
+      "kind": "Gesetz",
+      "subject": "Luftverkehr; Deutsche Post AG, Deutsche Postbank AG, Deutsche Telekom AG; Verfassungsschutz, Nachrichtendienst; Zollverwaltung; Bundesgrenzschutz, Bundespolizei; Zwischenstaatliche Rechtshilfe; Zölle; Waffen; Beschusswesen; Eisenbahnbaurecht und Eisenbahnbetriebsrecht; Kernenergie; Ausländerrecht; Öffentliche Informationstechnik; Behördenaufbau; Besoldung, Reise- und Umzugskosten, Unterhaltszuschuss; Apotheken- und Arzneimittelwesen, Gifte; Pass-, Ausweis- und Meldewesen; Bundeskriminalpolizei"
+    },
+    {
+      "title": "Siebte Verordnung über die Freigabe von Vorräten des Erdölbevorratungsverbandes",
+      "date": "2026-10-21",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/312",
+      "citation": "BGBl. 2026 I Nr. 312 vom 21.10.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Gesetz zur Umsetzung der Richtlinie (EU) 2024/1785 zur Änderung der Richtlinie 2010/75/EU über Industrieemissionen",
+      "date": "2026-10-19",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/304",
+      "citation": "BGBl. 2026 I Nr. 304 vom 19.10.2026",
+      "gesta": "N012",
+      "kind": "Gesetz",
+      "subject": "Wasserwirtschaft; Umweltschutz; Bergbau"
+    },
+    {
+      "title": "Dritte Verordnung zur Änderung der EVPG-Verordnung",
+      "date": "2026-10-19",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/302",
+      "citation": "BGBl. 2026 I Nr. 302 vom 19.10.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher",
+      "date": "2026-10-15",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/293",
+      "citation": "BGBl. 2026 I Nr. 293 vom 15.10.2026",
+      "gesta": "C031",
+      "kind": "Gesetz",
+      "subject": "Nebengesetze zum Recht der Schuldverhältnisse"
+    },
+    {
+      "title": "Verordnung zur Modernisierung der nationalen Umsetzung von europäischen Regelungen zum Ökodesign und zur Energieverbrauchskennzeichnung",
+      "date": "2026-10-14",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/292",
+      "citation": "BGBl. 2026 I Nr. 292 vom 14.10.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Energieversorgung"
+    },
+    {
+      "title": "Gesetz zur Änderung des Umwelt-Rechtsbehelfsgesetzes und weiterer umweltrechtlicher Vorschriften",
+      "date": "2026-10-05",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/286",
+      "citation": "BGBl. 2026 I Nr. 286 vom 05.10.2026",
+      "gesta": "N013",
+      "kind": "Gesetz",
+      "subject": "Umweltschutz; Naturschutz; Bergbau"
+    },
+    {
+      "title": "Zweite Verordnung zur Änderung der Verordnung zur Kennzeichnung der Kraftfahrzeuge mit geringem Beitrag zur Schadstoffbelastung",
+      "date": "2026-09-30",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/278",
+      "citation": "BGBl. 2026 I Nr. 278 vom 30.09.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Bekanntmachung über das Inkrafttreten des Ersten Gesetzes zur Änderung des Hohe-See-Einbringungsgesetzes",
+      "date": "2026-09-28",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/274",
+      "citation": "BGBl. 2026 I Nr. 274 vom 28.09.2026",
+      "gesta": "",
+      "kind": "Sonstiges",
+      "subject": "Umweltschutz"
+    },
+    {
+      "title": "Verordnung zur Umsetzung von § 27 Absatz 7 Satz 1 des Bundesbeamtengesetzes im Geschäftsbereich des Bundesministeriums der Justiz und für Verbraucherschutz",
+      "date": "2026-09-18",
+      "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/264",
+      "citation": "BGBl. 2026 I Nr. 264 vom 18.09.2026",
+      "gesta": "",
+      "kind": "Verordnung",
+      "subject": "Beamte"
+    }
+  ],
   "consultations": {
     "count": 0,
     "open": 0,
