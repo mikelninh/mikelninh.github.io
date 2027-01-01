@@ -1,30 +1,30 @@
 {
   "schema": "lifebench-official-monitor-v1",
-  "generated_at": "2026-12-31T23:32:54Z",
+  "generated_at": "2027-01-01T14:54:55Z",
   "contract": "Observed official parliamentary records are not the same as promulgation, effective law or measured impact.",
   "sources": {
     "dip": {
       "status": "ok",
       "url": "https://dip.bundestag.de/",
       "count": 483,
-      "checked_at": "2026-12-31T23:32:54Z"
+      "checked_at": "2027-01-01T14:54:55Z"
     },
     "gazette": {
       "status": "ok",
       "url": "https://www.recht.bund.de/",
       "count": 500,
-      "checked_at": "2026-12-31T23:32:54Z"
+      "checked_at": "2027-01-01T14:54:55Z"
     },
     "gii": {
-      "status": "ok",
+      "status": "unavailable",
       "url": "https://www.gesetze-im-internet.de/aktuDienst.html",
-      "count": 281,
-      "checked_at": "2026-12-31T23:32:54Z"
+      "count": 0,
+      "checked_at": "2027-01-01T14:54:55Z"
     },
     "consultations": {
       "status": "ok",
       "url": "https://github.com/mikelninh/mikelninh.github.io/issues",
-      "checked_at": "2026-12-31T23:32:54Z"
+      "checked_at": "2027-01-01T14:54:55Z"
     }
   },
   "cases": [
@@ -135,6 +135,167 @@
         "verified": true,
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/422",
         "citation": "BGBl. 2026 I Nr. 422 vom 23.12.2026",
+        "source": "BGBl GESTA exact match"
+      },
+      "entry_into_force": {
+        "verified": false,
+        "date": null,
+        "reason": "Full official legal text and commencement clause require independent verification"
+      },
+      "impact": {
+        "verified": false,
+        "reason": "No independently validated outcome series attached"
+      }
+    },
+    {
+      "id": "333129",
+      "title": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+      "type": "official_legislative_procedure",
+      "gesta": "E030",
+      "status_raw": "Verkündet",
+      "stage": "promulgated",
+      "source_updated_at": "2027-01-01T12:08:04+01:00",
+      "source_date": "2026-12-18",
+      "source_url": "https://dip.bundestag.de/vorgang/333129",
+      "positions": [
+        {
+          "date": "2026-03-27",
+          "house": "Bundesrat",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "689606"
+        },
+        {
+          "date": "2026-04-20",
+          "house": "Bundestag",
+          "event": "Gesetzentwurf",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "690876"
+        },
+        {
+          "date": "2026-04-23",
+          "house": "Bundestag",
+          "event": "1. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691484"
+        },
+        {
+          "date": "2026-04-27",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691660"
+        },
+        {
+          "date": "2026-04-28",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "691770"
+        },
+        {
+          "date": "2026-05-05",
+          "house": "Bundesrat",
+          "event": "Plenarantrag",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692066"
+        },
+        {
+          "date": "2026-05-05",
+          "house": "Bundesrat",
+          "event": "Plenarantrag",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692069"
+        },
+        {
+          "date": "2026-05-08",
+          "house": "Bundesrat",
+          "event": "1. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692505"
+        },
+        {
+          "date": "2026-05-08",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692565"
+        },
+        {
+          "date": "2026-05-13",
+          "house": "Bundestag",
+          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "692858"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Beschlussempfehlung und Bericht",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705560"
+        },
+        {
+          "date": "2026-12-09",
+          "house": "Bundestag",
+          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705702"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "2. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706168"
+        },
+        {
+          "date": "2026-12-10",
+          "house": "Bundestag",
+          "event": "3. Beratung",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706173"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705916"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Unterrichtung über Gesetzesbeschluss des BT",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705972"
+        },
+        {
+          "date": "2026-12-11",
+          "house": "Bundesrat",
+          "event": "Empfehlungen der Ausschüsse",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "705979"
+        },
+        {
+          "date": "2026-12-18",
+          "house": "Bundesrat",
+          "event": "2. Durchgang",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706790"
+        },
+        {
+          "date": "2026-12-18",
+          "house": "Bundesrat",
+          "event": "Beschlussdrucksache",
+          "source": "https://dip.bundestag.de/vorgang/333129",
+          "position_id": "706891"
+        }
+      ],
+      "promulgation": {
+        "verified": true,
+        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/439",
+        "citation": "BGBl. 2026 I Nr. 439 vom 31.12.2026",
         "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
@@ -1143,132 +1304,6 @@
         "verified": true,
         "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/426",
         "citation": "BGBl. 2026 I Nr. 426 vom 23.12.2026",
-        "source": "BGBl GESTA exact match"
-      },
-      "entry_into_force": {
-        "verified": false,
-        "date": null,
-        "reason": "Full official legal text and commencement clause require independent verification"
-      },
-      "impact": {
-        "verified": false,
-        "reason": "No independently validated outcome series attached"
-      }
-    },
-    {
-      "id": "338331",
-      "title": "Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung",
-      "type": "official_legislative_procedure",
-      "gesta": "G017",
-      "status_raw": "Verkündet",
-      "stage": "promulgated",
-      "source_updated_at": "2026-12-23T09:48:46+01:00",
-      "source_date": "2026-12-18",
-      "source_url": "https://dip.bundestag.de/vorgang/338331",
-      "positions": [
-        {
-          "date": "2026-08-14",
-          "house": "Bundesrat",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "698390"
-        },
-        {
-          "date": "2026-09-07",
-          "house": "Bundestag",
-          "event": "Gesetzentwurf",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "699058"
-        },
-        {
-          "date": "2026-09-11",
-          "house": "Bundesrat",
-          "event": "Empfehlungen der Ausschüsse",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "699450"
-        },
-        {
-          "date": "2026-09-25",
-          "house": "Bundesrat",
-          "event": "1. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "700467"
-        },
-        {
-          "date": "2026-09-25",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "700534"
-        },
-        {
-          "date": "2026-09-25",
-          "house": "Bundestag",
-          "event": "1. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "700663"
-        },
-        {
-          "date": "2026-09-30",
-          "house": "Bundestag",
-          "event": "Unterrichtung über Stellungnahme des BR und Gegenäußerung der BRg",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "700889"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Beschlussempfehlung und Bericht",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "705577"
-        },
-        {
-          "date": "2026-12-09",
-          "house": "Bundestag",
-          "event": "Bericht gemäß § 96 Geschäftsordnung BT",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "705701"
-        },
-        {
-          "date": "2026-12-10",
-          "house": "Bundestag",
-          "event": "2. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "705884"
-        },
-        {
-          "date": "2026-12-10",
-          "house": "Bundestag",
-          "event": "3. Beratung",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "705887"
-        },
-        {
-          "date": "2026-12-11",
-          "house": "Bundesrat",
-          "event": "Unterrichtung über Gesetzesbeschluss des BT",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "705904"
-        },
-        {
-          "date": "2026-12-18",
-          "house": "Bundesrat",
-          "event": "2. Durchgang",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "706785"
-        },
-        {
-          "date": "2026-12-18",
-          "house": "Bundesrat",
-          "event": "Beschlussdrucksache",
-          "source": "https://dip.bundestag.de/vorgang/338331",
-          "position_id": "706885"
-        }
-      ],
-      "promulgation": {
-        "verified": true,
-        "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/411",
-        "citation": "BGBl. 2026 I Nr. 411 vom 22.12.2026",
         "source": "BGBl GESTA exact match"
       },
       "entry_into_force": {
